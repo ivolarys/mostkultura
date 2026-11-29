@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T13:29:48+00:00",
+ "fetched_at": "2026-11-29T13:42:38+00:00",
  "events": [
   {
    "title": "Česká mše vánoční",
@@ -48,30 +48,6 @@
    "lon": null,
    "geo": null,
    "id": "zirec-domov:949f8cfeace2"
-  },
-  {
-   "title": "2. workshop 3. LF UK",
-   "start": "2026-11-27T00:00:00+01:00",
-   "source": "zirec-domov",
-   "url": "https://www.domovsvatehojosefa.cz/2-workshop-3-lf-uk",
-   "end": null,
-   "all_day": true,
-   "place": null,
-   "place_raw": null,
-   "venue": "Domov sv. Josefa",
-   "category": null,
-   "native_category": null,
-   "description": "",
-   "image": "https://www.domovsvatehojosefa.cz/data/images-article-list/924-ivo-4548.jpg",
-   "native_id": "2026-11-27|2. workshop 3. LF UK",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "zirec-domov:ad8a0edb34d5"
   },
   {
    "title": "Empowerment v praxi",

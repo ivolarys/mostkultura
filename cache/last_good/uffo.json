@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T13:32:59+00:00",
+ "fetched_at": "2026-11-29T13:45:50+00:00",
  "events": [
   {
    "title": "JAKUB SMOLÍK: 40 LET S VÁMI",
@@ -15,7 +15,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183042-f80208",
+   "native_id": "1795952194418-376733",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -23,31 +23,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:122678715aa5"
-  },
-  {
-   "title": "ŠTÍSTKO A POUPĚNKA...A KDE JE POUPĚNKA?",
-   "start": "2026-11-28T15:00:00+01:00",
-   "source": "uffo",
-   "url": "https://uffo.cz/stistko-a-poupenka-a-kde-je-poupenka-p5039/",
-   "end": "2026-11-28T17:00:00+01:00",
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "UFFO Trutnov",
-   "category": null,
-   "native_category": "Akce pro děti, Koncert, Pro nejmenší",
-   "description": "Ahoj Broučkové, rok se s rokem sešel a my pro vás máme nové představení s písničkami z nového filmu Zpívej s námi. Tento...",
-   "image": "https://cdn.uffo.cz/images/0/826d32192e2284cb/3/stistko-a-poupenka-a-kde-je-poupenka.jpg?hash=320733603",
-   "native_id": "1795862183046-fed748",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "uffo:5bbef6ac693c"
+   "id": "uffo:5f8444142ee8"
   },
   {
    "title": "MUZIKÁLY NARUBY",
@@ -63,7 +39,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183051-dcb22c",
+   "native_id": "1795952194420-08236c",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -71,7 +47,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:fe5309e9e971"
+   "id": "uffo:72ed55021961"
   },
   {
    "title": "WOHNOUT: BOHÉMSKÝCH 30",
@@ -87,7 +63,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183055-5294e0",
+   "native_id": "1795952194422-dcbd54",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -95,7 +71,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:cf62ae1ee474"
+   "id": "uffo:23b05b0f9883"
   },
   {
    "title": "HOTEL MODRÁ HVĚZDA",
@@ -111,7 +87,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183093-9ec034",
+   "native_id": "1795952194427-28f27e",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -119,7 +95,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:ee2a110d7d1b"
+   "id": "uffo:86a36043f1f4"
   },
   {
    "title": "DRAZÍ RODIČE",
@@ -135,7 +111,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183097-6f5617",
+   "native_id": "1795952194427-eaa0da",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -143,7 +119,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:abe3b49bafa5"
+   "id": "uffo:90af0c9b73a3"
   },
   {
    "title": "POŘÁD JSEM TO JÁ",
@@ -159,7 +135,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183122-8a4e29",
+   "native_id": "1795952194433-99e67a",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -167,7 +143,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:ea88970f931c"
+   "id": "uffo:4dfb5c1b64d5"
   },
   {
    "title": "LORDI",
@@ -183,7 +159,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183123-0560eb",
+   "native_id": "1795952194433-ed9337",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -191,7 +167,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:7956f1ce3d9c"
+   "id": "uffo:cef1bdef1a49"
   },
   {
    "title": "LAVIČKA",
@@ -207,7 +183,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183123-02e533",
+   "native_id": "1795952194434-0a79c4",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -215,7 +191,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:663a5ec42fac"
+   "id": "uffo:ff77b75dbe46"
   },
   {
    "title": "OLMERKA",
@@ -231,7 +207,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183133-a17e33",
+   "native_id": "1795952194440-84171e",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -239,7 +215,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:982d6c3ea8b1"
+   "id": "uffo:fda40090d724"
   },
   {
    "title": "SNOWBOARĎÁCI",
@@ -255,7 +231,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183134-baec23",
+   "native_id": "1795952194441-e8a1e7",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -263,7 +239,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:6751484135eb"
+   "id": "uffo:e03e2a229355"
   },
   {
    "title": "TRAGÉDIE LIBLICE",
@@ -279,7 +255,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183141-9b63ff",
+   "native_id": "1795952194445-580e9b",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -287,7 +263,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:d8b65de11e02"
+   "id": "uffo:eb35f6d07cc6"
   },
   {
    "title": "CIRKUS BAZAR",
@@ -303,7 +279,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183142-d64767",
+   "native_id": "1795952194446-6537d8",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -311,7 +287,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:4260daf0974e"
+   "id": "uffo:63dd96139d9c"
   },
   {
    "title": "ST. ART",
@@ -327,7 +303,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183149-eeff79",
+   "native_id": "1795952194448-de4912",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -335,7 +311,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:50f761cb855c"
+   "id": "uffo:86c55b486a23"
   },
   {
    "title": "IVAN MLÁDEK & BANJO BAND",
@@ -351,7 +327,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183152-77ae76",
+   "native_id": "1795952194451-69b928",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -359,7 +335,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:a4d37c23b916"
+   "id": "uffo:f408d5280581"
   },
   {
    "title": "JURAČKA A TRÁVNÍČEK: HORY BEZ FILTRU",
@@ -375,7 +351,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183152-95d566",
+   "native_id": "1795952194452-8bfe5f",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -383,7 +359,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:e7fb6eb8a23a"
+   "id": "uffo:198784b6b1cc"
   },
   {
    "title": "KOMIKAZE",
@@ -399,7 +375,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183154-c80736",
+   "native_id": "1795952194452-341feb",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -407,7 +383,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:c9d5cbee3390"
+   "id": "uffo:48e8b7acbd34"
   },
   {
    "title": "ONDŘEJ RUML: ZAPOMENUTÝ PŘÍBĚH",
@@ -423,7 +399,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183155-55acec",
+   "native_id": "1795952194453-6c2a36",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -431,7 +407,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:e3ef12a0443c"
+   "id": "uffo:29690c2eec93"
   },
   {
    "title": "SOUBOJ KLAVÍRŮ",
@@ -447,7 +423,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183156-72300b",
+   "native_id": "1795952194454-82487e",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -455,7 +431,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:5d0370f6eb21"
+   "id": "uffo:36862b9e4682"
   },
   {
    "title": "DAN BÁRTA & ILLUSTRATOSPHERE & LASH & GREY",
@@ -471,7 +447,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183157-b6b8e8",
+   "native_id": "1795952194455-f9db3d",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -479,7 +455,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:a7df0b0a946f"
+   "id": "uffo:72bb10771c32"
   },
   {
    "title": "LUCIE KUTROVÁ: POLÁRNÍ EXPEDICE KUNGSLEDEN",
@@ -495,7 +471,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183159-c6266a",
+   "native_id": "1795952194456-54ea82",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -503,7 +479,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:68df943ba992"
+   "id": "uffo:3a3bf80d292b"
   },
   {
    "title": "PAVLA BIČÍKOVÁ: SEVERNÍ MAKEDONIE",
@@ -519,7 +495,7 @@
    "native_category": "Cestopisná přednáška",
    "description": "",
    "image": "https://cdn.uffo.cz/images/0/fadc2157b1779603/3/pavla-bicikova-severni-makedonie.JPG?hash=320733603",
-   "native_id": "1795862183161-f822f0",
+   "native_id": "1795952194459-44fd06",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -527,7 +503,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:2a6f738b11e4"
+   "id": "uffo:a0506d25f7f5"
   },
   {
    "title": "Avengers: Doomsday",
@@ -543,7 +519,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183162-b9f4a6",
+   "native_id": "1795952194459-fd427d",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -551,7 +527,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:77bad9cdc132"
+   "id": "uffo:8d2a544e7000"
   },
   {
    "title": "Avengers: Doomsday",
@@ -567,7 +543,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183164-fd4ebf",
+   "native_id": "1795952194460-d16fcb",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -575,7 +551,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:03f6ba0018ac"
+   "id": "uffo:0110219eda93"
   },
   {
    "title": "Avengers: Doomsday",
@@ -591,7 +567,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183165-fa4434",
+   "native_id": "1795952194460-3fca32",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -599,7 +575,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:185a23616d2d"
+   "id": "uffo:522dd1b651de"
   },
   {
    "title": "MIKROPÁRTY S KARLEM ŠÍPEM",
@@ -615,7 +591,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183165-3f180c",
+   "native_id": "1795952194461-d3e5f8",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -623,7 +599,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:0dc02f0b305d"
+   "id": "uffo:d1845e1bbe85"
   },
   {
    "title": "SUPRČUPR MIKULÁŠSKÁ",
@@ -639,7 +615,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183166-7afcd4",
+   "native_id": "1795952194461-40a033",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -647,7 +623,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:329cee312222"
+   "id": "uffo:dd366691cc30"
   },
   {
    "title": "AKADEMIE TŘETÍHO VĚKU",
@@ -663,7 +639,7 @@
    "native_category": "Ostatní akce, Přednáška",
    "description": "",
    "image": "https://cdn.uffo.cz/images/0/c9b733eba911fecc/3/akademie-tretiho-veku.jpg?hash=320733603",
-   "native_id": "1795862183167-3ef7a9",
+   "native_id": "1795952194462-eb04cd",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -671,23 +647,23 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:156b0f82fb2e"
+   "id": "uffo:a7544c36e06a"
   },
   {
    "title": "ROZSVÍCENÍ VÁNOČNÍHO STROMU",
    "start": "2026-11-29T13:00:00+01:00",
    "source": "uffo",
-   "url": "https://uffo.cz/rozsviceni-vanocniho-stromu-p7629/",
+   "url": "https://uffo.cz/program/",
    "end": "2026-11-29T15:00:00+01:00",
    "all_day": false,
    "place": null,
    "place_raw": null,
    "venue": "UFFO Trutnov",
    "category": null,
-   "native_category": "Trutnovské Vánoce",
+   "native_category": null,
    "description": "",
-   "image": "https://cdn.uffo.cz/images/0/a1f3d23669f5c472/3/rozsviceni-vanocniho-stromu.jpg?hash=320733603",
-   "native_id": "1795862183172-7f2440",
+   "image": null,
+   "native_id": "1795952194462-33f2f5",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -695,7 +671,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:b6adadae58d5"
+   "id": "uffo:8c4eef5795bb"
   },
   {
    "title": "LUCIE BÍLÁ, RECITÁL",
@@ -711,7 +687,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183173-9ce793",
+   "native_id": "1795952194463-3aac31",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -719,7 +695,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:c33426fc8de6"
+   "id": "uffo:db185badcccb"
   },
   {
    "title": "JAK ANDĚLÍČEK ZACHRÁNIL VÁNOCE",
@@ -735,7 +711,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183175-071e4e",
+   "native_id": "1795952194464-8449bd",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -743,7 +719,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:787347dd4b52"
+   "id": "uffo:0d8aca9fa326"
   },
   {
    "title": "MARTIN PŮLPÁN: HEDVÁBNÁ STEZKA",
@@ -759,7 +735,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183177-cbcee2",
+   "native_id": "1795952194465-f7544f",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -767,7 +743,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:e24f32417454"
+   "id": "uffo:5c80816455c7"
   },
   {
    "title": "O ČERTOVI",
@@ -783,7 +759,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183178-a33d6f",
+   "native_id": "1795952194465-39479b",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -791,7 +767,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:a5a798be23ff"
+   "id": "uffo:c5a95ac6fad9"
   },
   {
    "title": "MICHAL HERTLÍK: LATINSKÁ AMERIKA",
@@ -807,7 +783,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183181-454b5b",
+   "native_id": "1795952194466-a53221",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -815,7 +791,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:42b080e352db"
+   "id": "uffo:ea2ffb145ae8"
   },
   {
    "title": "JAK ANDĚLÍČEK ZACHRÁNIL VÁNOCE",
@@ -831,7 +807,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183183-bf0407",
+   "native_id": "1795952194466-3fe861",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -839,7 +815,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:f4ccf84a2bed"
+   "id": "uffo:f20a266a004b"
   },
   {
    "title": "POHÁDKY Z PAŘEZOVÉ CHALOUPKY",
@@ -855,7 +831,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183184-f4b0d0",
+   "native_id": "1795952194467-5e8187",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -863,7 +839,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:27f4eef0a0f6"
+   "id": "uffo:b74007eaf684"
   },
   {
    "title": "POHÁDKY Z PAŘEZOVÉ CHALOUPKY",
@@ -879,7 +855,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183185-50057d",
+   "native_id": "1795952194467-afbef9",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -887,7 +863,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:52c279490132"
+   "id": "uffo:bcbb8d4b3f18"
   },
   {
    "title": "CHOVÁNÍ, KTERÉ OTEVÍRÁ DVEŘE – ETIKETA PRO KAŽDÝ DEN",
@@ -903,7 +879,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183186-9ae182",
+   "native_id": "1795952194468-58f57e",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -911,7 +887,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:49d3d0764151"
+   "id": "uffo:2b614c1ca5b2"
   },
   {
    "title": "CHOVÁNÍ, KTERÉ OTEVÍRÁ DVEŘE – ETIKETA PRO KAŽDÝ DEN",
@@ -927,7 +903,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183186-043615",
+   "native_id": "1795952194468-b2a12b",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -935,7 +911,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:6a7b829bdda4"
+   "id": "uffo:ef00d8fc67dc"
   },
   {
    "title": "PETR A LUCIE",
@@ -951,7 +927,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183187-3dfbe6",
+   "native_id": "1795952194469-b3463e",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -959,7 +935,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:8e522fb356d1"
+   "id": "uffo:82a8c294eaf0"
   },
   {
    "title": "PETR A LUCIE",
@@ -975,7 +951,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183188-e6129e",
+   "native_id": "1795952194469-c28602",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -983,7 +959,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:0da22336ad36"
+   "id": "uffo:b46ebe39df1e"
   },
   {
    "title": "TRUTNOV OPEN CHAMPIONS NIGHT",
@@ -999,7 +975,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183189-31d3aa",
+   "native_id": "1795952194471-2c1758",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1007,7 +983,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:fdacd5551783"
+   "id": "uffo:564a585fe133"
   },
   {
    "title": "ADVENTNÍ TRHY V UFFU",
@@ -1023,7 +999,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183192-311021",
+   "native_id": "1795952194471-d58fbe",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1031,7 +1007,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:478f2910e26a"
+   "id": "uffo:566a0e6a859b"
   },
   {
    "title": "ADVENTNÍ TRHY V UFFU",
@@ -1047,7 +1023,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183195-4efe42",
+   "native_id": "1795952194472-d1416c",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1055,7 +1031,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:2c39a779487d"
+   "id": "uffo:80472b7cd388"
   },
   {
    "title": "ADVENTNÍ TRHY V UFFU",
@@ -1071,7 +1047,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183196-0b4600",
+   "native_id": "1795952194473-49c7a7",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1079,7 +1055,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:232101625392"
+   "id": "uffo:f7ffd707f0bc"
   },
   {
    "title": "ZÁVADNÝ OBSAH",
@@ -1095,7 +1071,7 @@
    "native_category": "Divadelní představení",
    "description": "",
    "image": "https://cdn.uffo.cz/images/0/bd3fa143b3fbcec5/3/zavadny-obsah.gif?hash=320733603",
-   "native_id": "1795862183198-b40e56",
+   "native_id": "1795952194473-b80aa9",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1103,7 +1079,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:4db9d6cec34b"
+   "id": "uffo:4579c445501f"
   },
   {
    "title": "MOBILNÍ PLANETÁRIUM",
@@ -1119,7 +1095,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183199-af7703",
+   "native_id": "1795952194474-664668",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1127,7 +1103,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:241dd021314f"
+   "id": "uffo:20731eca3b50"
   },
   {
    "title": "KRAMPUS PRŮVOD",
@@ -1143,7 +1119,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183200-f0483f",
+   "native_id": "1795952194474-a7bfab",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1151,7 +1127,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:ccbc9376739e"
+   "id": "uffo:c473b1308fc8"
   },
   {
    "title": "OSLAVY NOVÉHO ROKU",
@@ -1167,7 +1143,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183201-6a055b",
+   "native_id": "1795952194475-e62978",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1175,7 +1151,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:70343bbb4db4"
+   "id": "uffo:0e2079a01db4"
   },
   {
    "title": "VÁNOČNÍ TRHY NA KRAKONOŠOVĚ NÁMĚSTÍ",
@@ -1191,7 +1167,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183201-9d630b",
+   "native_id": "1795952194475-eb17f7",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1199,7 +1175,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:cc2472661186"
+   "id": "uffo:ffe5c97f7dc9"
   },
   {
    "title": "AKADEMIE TŘETÍHO VĚKU",
@@ -1215,7 +1191,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183202-f01a73",
+   "native_id": "1795952194476-85f8b0",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1223,7 +1199,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:dfcff20b4cd6"
+   "id": "uffo:8d9e50f523dc"
   },
   {
    "title": "AKADEMIE TŘETÍHO VĚKU",
@@ -1239,7 +1215,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183203-374ecb",
+   "native_id": "1795952194477-e44d20",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1247,7 +1223,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:52e0d263e498"
+   "id": "uffo:2e9ce19181fe"
   },
   {
    "title": "BENEFIČNÍ VYSTOUPENÍ ŠKOL",
@@ -1263,7 +1239,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183208-2c735f",
+   "native_id": "1795952194477-d6f392",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1271,7 +1247,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:4f3d4d8a1f59"
+   "id": "uffo:30d0c32d813d"
   },
   {
    "title": "BENEFIČNÍ VYSTOUPENÍ ŠKOL",
@@ -1287,7 +1263,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183209-bf9c50",
+   "native_id": "1795952194478-88251b",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1295,7 +1271,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:509fdf41e26f"
+   "id": "uffo:30687c3e333b"
   },
   {
    "title": "Beckham - Studio DVA",
@@ -1311,7 +1287,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183211-c75bcf",
+   "native_id": "1795952194479-07a587",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1319,7 +1295,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:beb767a88231"
+   "id": "uffo:ba0d20a70a3f"
   },
   {
    "title": "ROCK´N´ROLLEM PROTI RAKOVINĚ VOL. 2",
@@ -1335,7 +1311,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183213-dc9aff",
+   "native_id": "1795952194479-53befe",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1343,7 +1319,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:ea55896ca8bc"
+   "id": "uffo:99adb23dd3c1"
   },
   {
    "title": "LUCIE BÍLÁ, RECITÁL",
@@ -1359,7 +1335,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183213-942ee9",
+   "native_id": "1795952194480-32f2e1",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1367,7 +1343,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:d79ff50ea503"
+   "id": "uffo:89abdd5bf0e0"
   },
   {
    "title": "SOUBORNÉ DÍLO W. SHAKESPEARA VE 120 MINUTÁCH",
@@ -1383,7 +1359,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183215-ffa6e5",
+   "native_id": "1795952194481-b829aa",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1391,7 +1367,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:2d09c9eae250"
+   "id": "uffo:4af1cd325b0b"
   },
   {
    "title": "S LUBOMÍREM BRABCEM O ANTARKTIDĚ",
@@ -1407,7 +1383,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183215-6683f4",
+   "native_id": "1795952194482-1cff3f",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1415,7 +1391,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:c03537ad5a23"
+   "id": "uffo:2a0053c719c4"
   },
   {
    "title": "LADISLAV ZIBURA: DO JAPONSKA!",
@@ -1431,7 +1407,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183216-ecab6b",
+   "native_id": "1795952194482-6c3887",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1439,7 +1415,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:7d3d93ecc6c0"
+   "id": "uffo:27287bd878b8"
   },
   {
    "title": "LADISLAV ZIBURA: DO JAPONSKA!",
@@ -1455,7 +1431,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183217-8c11d6",
+   "native_id": "1795952194483-fac1b7",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1463,103 +1439,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:a71dd885a0b7"
-  },
-  {
-   "title": "Santova kouzelná dílna",
-   "start": "2026-11-28T16:30:00+01:00",
-   "source": "uffo",
-   "url": "https://uffo.cz/santova-kouzelna-dilna-p7803/",
-   "end": "2026-11-28T18:30:00+01:00",
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Kino Vesmír",
-   "category": null,
-   "native_category": "Film",
-   "description": "",
-   "image": "https://cdn.uffo.cz/images/0/307bda0e316d6b8b/3/santova-kouzelna-dilna.jpg?hash=320733603",
-   "native_id": "1795862183218-ba0936",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "uffo:bc5bd4ddb06e"
-  },
-  {
-   "title": "Tři přání pro Popelku",
-   "start": "2026-11-28T16:45:00+01:00",
-   "source": "uffo",
-   "url": "https://uffo.cz/tri-prani-pro-popelku-p7804/",
-   "end": "2026-11-28T18:45:00+01:00",
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Kino Vesmír",
-   "category": null,
-   "native_category": "Film",
-   "description": "Film Tři přání pro Popelku přináší tradiční příběh, který je však trochu jiný než ty, co už známe. Popelka je velkou fan...",
-   "image": "https://cdn.uffo.cz/images/0/f65bdc657adfde92/3/tri-prani-pro-popelku.jpg?hash=320733603",
-   "native_id": "1795862183218-1b48a6",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "uffo:64fdc239a540"
-  },
-  {
-   "title": "Rámájana: Zrození legendy",
-   "start": "2026-11-28T18:30:00+01:00",
-   "source": "uffo",
-   "url": "https://uffo.cz/ramajana-zrozeni-legendy-p7805/",
-   "end": "2026-11-28T20:30:00+01:00",
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Kino Vesmír",
-   "category": null,
-   "native_category": "Film",
-   "description": "",
-   "image": "https://cdn.uffo.cz/images/0/aa9cb7adda6dc67e/3/ramajana-zrozeni-legendy.jpg?hash=320733603",
-   "native_id": "1795862183219-2f122b",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "uffo:8ed2544fe8ed"
-  },
-  {
-   "title": "Všichni fotři jsou lotři",
-   "start": "2026-11-28T19:00:00+01:00",
-   "source": "uffo",
-   "url": "https://uffo.cz/vsichni-fotri-jsou-lotri-p7806/",
-   "end": "2026-11-28T21:00:00+01:00",
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Kino Vesmír",
-   "category": null,
-   "native_category": "Film",
-   "description": "",
-   "image": "https://cdn.uffo.cz/images/0/5bcde716a6248141/3/vsichni-fotri-jsou-lotri.jpg?hash=320733603",
-   "native_id": "1795862183224-f332de",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "uffo:1927d0788fee"
+   "id": "uffo:d2776e042cb9"
   },
   {
    "title": "Hexe: Magický svět",
@@ -1575,7 +1455,7 @@
    "native_category": "Film",
    "description": "",
    "image": "https://cdn.uffo.cz/images/0/7561cfdce7b926f6/3/hexe-magicky-svet.png?hash=320733603",
-   "native_id": "1795862183225-c1d5db",
+   "native_id": "1795952194484-f57d3a",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1583,7 +1463,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:6fd999ec1d62"
+   "id": "uffo:e7ad4a2f2a2b"
   },
   {
    "title": "Máma a Táta jsou Boží",
@@ -1599,7 +1479,7 @@
    "native_category": "Film",
    "description": "",
    "image": "https://cdn.uffo.cz/images/0/784b0d0e48cc4d41/3/mama-a-tata-jsou-bozi.jpg?hash=320733603",
-   "native_id": "1795862183226-e42b74",
+   "native_id": "1795952194485-caa0f0",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1607,7 +1487,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:6f2679566482"
+   "id": "uffo:b4570f1e0a37"
   },
   {
    "title": "Všichni fotři jsou lotři",
@@ -1623,7 +1503,7 @@
    "native_category": "Film",
    "description": "",
    "image": "https://cdn.uffo.cz/images/0/5bcde716a6248141/3/vsichni-fotri-jsou-lotri.jpg?hash=320733603",
-   "native_id": "1795862183227-7d9780",
+   "native_id": "1795952194485-154061",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1631,7 +1511,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:29b46006d06c"
+   "id": "uffo:db42c037fe14"
   },
   {
    "title": "Něco jako rodina",
@@ -1647,7 +1527,7 @@
    "native_category": "Film",
    "description": "",
    "image": "https://cdn.uffo.cz/images/0/46cd3d070f89dac8/3/neco-jako-rodina.jpg?hash=320733603",
-   "native_id": "1795862183228-8aeb16",
+   "native_id": "1795952194486-3d191d",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1655,7 +1535,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:db0a3da3c3e2"
+   "id": "uffo:58a8a4698b63"
   },
   {
    "title": "TALK SHOW VOJTĚCHA BERNATSKÉHO",
@@ -1671,7 +1551,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183229-fbc3ef",
+   "native_id": "1795952194487-cd0e80",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1679,7 +1559,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:1186d02315af"
+   "id": "uffo:47de4e4cd970"
   },
   {
    "title": "Já, Rocky",
@@ -1695,7 +1575,7 @@
    "native_category": "Film",
    "description": "",
    "image": "https://cdn.uffo.cz/images/0/f110d4db3fcc2822/3/ja-rocky.png?hash=320733603",
-   "native_id": "1795862183230-44d328",
+   "native_id": "1795952194487-b12a21",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1703,7 +1583,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:c0396fb7c407"
+   "id": "uffo:882d95d9b643"
   },
   {
    "title": "První hvězda",
@@ -1719,7 +1599,7 @@
    "native_category": "Film",
    "description": "Romanu Kořínkovi je 45 let a patří mezi špičky ve svém oboru - gastronomii. Jeho celoživotním snem je získat svoji první...",
    "image": "https://cdn.uffo.cz/images/0/c5b1c0d6bef48355/3/prvni-hvezda.png?hash=320733603",
-   "native_id": "1795862183231-76652a",
+   "native_id": "1795952194488-c6c5a9",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1727,7 +1607,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:446ce5deec51"
+   "id": "uffo:4625f470d23b"
   },
   {
    "title": "Ženy v lihu",
@@ -1743,7 +1623,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183232-3136a2",
+   "native_id": "1795952194489-ab78de",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1751,7 +1631,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:281ef595e19f"
+   "id": "uffo:8572fde64bf9"
   },
   {
    "title": "Něco jako rodina",
@@ -1767,7 +1647,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183232-10f7d6",
+   "native_id": "1795952194489-9ac344",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1775,7 +1655,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:f08570dbe341"
+   "id": "uffo:cf5a4ce17f65"
   },
   {
    "title": "Ebenezer: Vánoční koleda",
@@ -1791,7 +1671,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183233-1e53e6",
+   "native_id": "1795952194490-0003e7",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1799,7 +1679,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:4ad15280f8a5"
+   "id": "uffo:a48bcb549c78"
   },
   {
    "title": "Dřevorubec",
@@ -1815,7 +1695,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183237-abad34",
+   "native_id": "1795952194491-70377d",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1823,7 +1703,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:a21d87bd8851"
+   "id": "uffo:2f0c6e300569"
   },
   {
    "title": "Primetime",
@@ -1839,7 +1719,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183240-1a5454",
+   "native_id": "1795952194494-2ffe76",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1847,7 +1727,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:79ccac48af76"
+   "id": "uffo:106ecc638051"
   },
   {
    "title": "Robert Richardson: Bílý ďábel",
@@ -1863,7 +1743,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183252-2fb8cf",
+   "native_id": "1795952194497-d6083e",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1871,7 +1751,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:cc87b4abc00d"
+   "id": "uffo:c693976fa3c8"
   },
   {
    "title": "Asterix a Obelix: Království Núbie",
@@ -1887,7 +1767,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183253-b336f3",
+   "native_id": "1795952194498-e2595a",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1895,7 +1775,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:21355ea4f946"
+   "id": "uffo:e29300258a74"
   },
   {
    "title": "Tři přání pro Popelku",
@@ -1911,7 +1791,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183254-3d59f7",
+   "native_id": "1795952194498-512fe6",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1919,7 +1799,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:6957a94f88ba"
+   "id": "uffo:269e0b864d27"
   },
   {
    "title": "Hunger Games: Úsvit sklizně",
@@ -1935,7 +1815,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183254-3357eb",
+   "native_id": "1795952194499-e7173b",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1943,7 +1823,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:2c5d59fc8f33"
+   "id": "uffo:37ed7dada31d"
   },
   {
    "title": "Šílená noc 2",
@@ -1959,7 +1839,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183255-de01ea",
+   "native_id": "1795952194502-38cc47",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1967,7 +1847,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:261d649adfb1"
+   "id": "uffo:b3b4b1663148"
   },
   {
    "title": "Hexe: Magický svět",
@@ -1983,7 +1863,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183256-d9d973",
+   "native_id": "1795952194506-f44897",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1991,7 +1871,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:ad766c25b1ac"
+   "id": "uffo:7657b9fb3a6d"
   },
   {
    "title": "Máma a Táta jsou Boží",
@@ -2007,7 +1887,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183257-b3ccc7",
+   "native_id": "1795952194507-c9283e",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2015,7 +1895,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:7e94894f1fe9"
+   "id": "uffo:730eee50c36c"
   },
   {
    "title": "Všichni fotři jsou lotři",
@@ -2031,7 +1911,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183258-f11d59",
+   "native_id": "1795952194507-75c713",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2039,7 +1919,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:c80f472b3fab"
+   "id": "uffo:b69888166a78"
   },
   {
    "title": "Já, Rocky",
@@ -2055,7 +1935,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183258-bbed65",
+   "native_id": "1795952194508-f1f2ad",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2063,7 +1943,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:552d478c9733"
+   "id": "uffo:bfd39711229f"
   },
   {
    "title": "Asterix a Obelix: Království Núbie",
@@ -2079,7 +1959,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183259-fdecf4",
+   "native_id": "1795952194509-65fcbe",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2087,7 +1967,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:b6ceee526e3e"
+   "id": "uffo:13354c8fc170"
   },
   {
    "title": "Hexe: Magický svět",
@@ -2103,7 +1983,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183260-213e6d",
+   "native_id": "1795952194509-9df1c7",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2111,7 +1991,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:9bed7d53cd54"
+   "id": "uffo:f3d7ca9296b3"
   },
   {
    "title": "Ebenezer: Vánoční koleda",
@@ -2127,7 +2007,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183262-618d20",
+   "native_id": "1795952194510-34698b",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2135,7 +2015,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:a89029c6bff7"
+   "id": "uffo:99e083043c77"
   },
   {
    "title": "Dobré vibrace",
@@ -2151,7 +2031,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183263-1b540b",
+   "native_id": "1795952194511-81c652",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2159,7 +2039,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:ac6e3ffaa256"
+   "id": "uffo:9755cb40314c"
   },
   {
    "title": "O DVANÁCTI MĚSÍČKÁCH",
@@ -2175,7 +2055,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183263-68cf44",
+   "native_id": "1795952194511-fab167",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2183,7 +2063,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:5512ac20668d"
+   "id": "uffo:9a20e96cbd7c"
   },
   {
    "title": "O DVANÁCTI MĚSÍČKÁCH",
@@ -2199,7 +2079,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183264-0dcf37",
+   "native_id": "1795952194512-12f7b3",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2207,7 +2087,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:f05145d6adfe"
+   "id": "uffo:9f4cfddce93b"
   },
   {
    "title": "RADKA TKÁČIKOVÁ: NEJKRÁSNĚJŠÍ TREKY V ANDÁCH",
@@ -2223,7 +2103,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183265-1b3478",
+   "native_id": "1795952194512-ba323b",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2231,7 +2111,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:55cd74d68d9f"
+   "id": "uffo:c8c75f704e95"
   },
   {
    "title": "ŤUKY ŤUK",
@@ -2247,7 +2127,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183265-e33507",
+   "native_id": "1795952194513-e260bc",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2255,7 +2135,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:87510e585575"
+   "id": "uffo:3fa6f5c635cf"
   },
   {
    "title": "IVAN MITRUS: 7.000 KM PŘES CHILE",
@@ -2271,7 +2151,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183266-673f2b",
+   "native_id": "1795952194513-d64d1a",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2279,7 +2159,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:fa725e450027"
+   "id": "uffo:ac6135b0aed1"
   },
   {
    "title": "Louskáček - Vánoční příběh",
@@ -2295,7 +2175,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183267-bfc5af",
+   "native_id": "1795952194514-bd6b8c",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2303,7 +2183,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:f736c05402d2"
+   "id": "uffo:9e4739d87641"
   },
   {
    "title": "JARO PÁVEK – HYPNOTERAPIE",
@@ -2319,7 +2199,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183268-5f80ac",
+   "native_id": "1795952194514-318931",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2327,7 +2207,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:98236f161edb"
+   "id": "uffo:263e267498a7"
   },
   {
    "title": "8. ROČNÍK YOGFEST HOR TRUTNOV",
@@ -2343,7 +2223,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183269-3c935f",
+   "native_id": "1795952194518-0b714a",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2351,7 +2231,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:31ba28489672"
+   "id": "uffo:b2efd3b7f1b5"
   },
   {
    "title": "PLES POD SNĚŽKOU – TANEČNÍ GALAVEČER",
@@ -2367,7 +2247,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183270-382a62",
+   "native_id": "1795952194518-14162b",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2375,7 +2255,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:35e4cf14173d"
+   "id": "uffo:eac3e534af55"
   },
   {
    "title": "Lajna - Konečně film!",
@@ -2391,7 +2271,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183270-5be4a8",
+   "native_id": "1795952194519-506a2c",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2399,7 +2279,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:4a0aec6e3785"
+   "id": "uffo:e0e74b094972"
   },
   {
    "title": "FUSION A EXPERIMENTAL/DANCE WORKSHOPY S ADÉL ZOE",
@@ -2415,7 +2295,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183271-d13fe6",
+   "native_id": "1795952194519-bc8b4c",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2423,7 +2303,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:f732d7e9f2b5"
+   "id": "uffo:907d70ee1f4c"
   },
   {
    "title": "DĚTSKÝ KARNEVAL S DIVADLEM EMILION",
@@ -2439,7 +2319,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183273-1d35d4",
+   "native_id": "1795952194520-1c84cf",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2447,7 +2327,79 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:23331504120f"
+   "id": "uffo:f7e2af81ffca"
+  },
+  {
+   "title": "TÁTA A SYN",
+   "start": "2027-02-28T16:00:00+01:00",
+   "source": "uffo",
+   "url": "https://uffo.cz/program/",
+   "end": "2027-02-28T18:00:00+01:00",
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "UFFO Trutnov",
+   "category": null,
+   "native_category": null,
+   "description": "",
+   "image": null,
+   "native_id": "1795952194520-7708ff",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "uffo:de575f901c46"
+  },
+  {
+   "title": "20 LET MOONDANCE ORCHESTRA",
+   "start": "2027-09-29T19:00:00+02:00",
+   "source": "uffo",
+   "url": "https://uffo.cz/program/",
+   "end": "2027-09-29T21:00:00+02:00",
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "UFFO Trutnov",
+   "category": null,
+   "native_category": null,
+   "description": "",
+   "image": null,
+   "native_id": "1795952194521-20eef2",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "uffo:36d58f62baa1"
+  },
+  {
+   "title": "MALINA BROTHERS",
+   "start": "2027-03-31T19:00:00+02:00",
+   "source": "uffo",
+   "url": "https://uffo.cz/program/",
+   "end": "2027-03-31T21:00:00+02:00",
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "UFFO Trutnov",
+   "category": null,
+   "native_category": null,
+   "description": "",
+   "image": null,
+   "native_id": "1795952194521-85520a",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "uffo:b681a1c2c5b4"
   },
   {
    "title": "N.VALENTOVÁ-3034 KM PŘES ALPY I PYRENEJE",
@@ -2463,7 +2415,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183273-4c5e22",
+   "native_id": "1795952194522-b14ed2",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2471,7 +2423,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:53940818f6e9"
+   "id": "uffo:ecfc2da0cc31"
   },
   {
    "title": "Já, Rocky",
@@ -2487,7 +2439,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183274-7742a5",
+   "native_id": "1795952194523-12471e",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2495,7 +2447,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:9fbfd99f76e4"
+   "id": "uffo:8df72f76d87b"
   },
   {
    "title": "Behemot!",
@@ -2511,7 +2463,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183276-08854d",
+   "native_id": "1795952194523-eb8747",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2519,7 +2471,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:d2d5fc86348f"
+   "id": "uffo:3a794138e379"
   },
   {
    "title": "Ebenezer: Vánoční koleda",
@@ -2535,7 +2487,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183277-8d7714",
+   "native_id": "1795952194524-f59b2c",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2543,7 +2495,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:61e587e3df5f"
+   "id": "uffo:eadcc3dccbd5"
   },
   {
    "title": "Pravda, nebo lež",
@@ -2559,7 +2511,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183278-954cba",
+   "native_id": "1795952194524-28f519",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2567,7 +2519,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:985d4ae8d16f"
+   "id": "uffo:9ac2ce5bc375"
   },
   {
    "title": "Fantom opery",
@@ -2583,7 +2535,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183279-5bbb31",
+   "native_id": "1795952194525-939f2d",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2591,7 +2543,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:3b128917f08e"
+   "id": "uffo:21e16d7553d6"
   },
   {
    "title": "Hunger Games: Úsvit sklizně",
@@ -2607,7 +2559,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183280-e79d1a",
+   "native_id": "1795952194525-e46b8f",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2615,7 +2567,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:6f0360367c38"
+   "id": "uffo:250a101d7fe9"
   },
   {
    "title": "Ženy v lihu",
@@ -2631,7 +2583,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183280-9de07e",
+   "native_id": "1795952194526-42dc6f",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2639,7 +2591,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:b4f542288fe3"
+   "id": "uffo:845303a277ed"
   },
   {
    "title": "Něco jako rodina",
@@ -2655,7 +2607,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183281-aee0d3",
+   "native_id": "1795952194527-42d3d7",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2663,7 +2615,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:216f6d1acfb5"
+   "id": "uffo:ef4262f56e54"
   },
   {
    "title": "Santova kouzelná dílna",
@@ -2679,7 +2631,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183282-b0a9a9",
+   "native_id": "1795952194527-64da20",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2687,7 +2639,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:36c05663bd8d"
+   "id": "uffo:c6209ebbb858"
   },
   {
    "title": "Dobré vibrace",
@@ -2703,7 +2655,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183282-103f75",
+   "native_id": "1795952194528-cd59b1",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2711,7 +2663,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:7aecf3f0c216"
+   "id": "uffo:f6b7c2267d9a"
   },
   {
    "title": "Kameňákovi",
@@ -2727,7 +2679,7 @@
    "native_category": null,
    "description": "",
    "image": null,
-   "native_id": "1795862183283-3666e9",
+   "native_id": "1795952194528-d67517",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -2735,7 +2687,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "uffo:8912e8613da9"
+   "id": "uffo:6d8740f77c7c"
   }
  ]
 }

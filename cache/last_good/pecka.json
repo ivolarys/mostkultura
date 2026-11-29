@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-11-28T13:33:24+00:00",
+ "fetched_at": "2026-11-29T13:46:15+00:00",
  "events": [
-  {
-   "title": "Rozsvícení vánočního stromku",
-   "start": "2026-11-28T15:00:00+01:00",
-   "source": "pecka",
-   "url": "https://www.mestys-pecka.cz/volny-cas/kalendar-akci-1/rozsviceni-vanocniho-stromku-1345_724cs.html",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Pecka - náměstí",
-   "category": null,
-   "native_category": null,
-   "description": "Vystoupení dětí ze ŽŠ a MŠ Pecka, občerstvení zajištěno.",
-   "image": "https://www.mestys-pecka.cz/evt_image.php?img=5447&width=300&v=1793948672",
-   "native_id": "event-1345",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "pecka:2433069ae9fe"
-  },
   {
    "title": "Smyslohraní",
    "start": "2026-12-03T09:00:00+01:00",
