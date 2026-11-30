@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T13:45:52+00:00",
+ "fetched_at": "2026-11-30T16:04:36+00:00",
  "events": [
   {
    "title": "Cello Republic",
@@ -768,6 +768,30 @@
    "lon": null,
    "geo": null,
    "id": "sd-jilm:9f37bd6846e3"
+  },
+  {
+   "title": "Muzikál Dùghall: Příběh ohně a meče",
+   "start": "2027-03-21T17:00:00+01:00",
+   "source": "sd-jilm",
+   "url": "https://www.sdjilm.cz/sd-jilm/divadelni-hra/muzikal-dughall-pribeh-ohne-a-mece-2026",
+   "end": null,
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "SD Jilm",
+   "category": "divadlo",
+   "native_category": "Divadelní představení",
+   "description": "Původní český muzikál o zakázané lásce, touze po moci a tajemných silách osudu z pera skladatele a zpěváka Jiřího Černého v podání loučeňského divadelního spolku Amadis.",
+   "image": "https://www.sdjilm.cz/storage/app/uploads/public/6b0/d41/aec/thumb_2063_250_250_0_0_auto.webp",
+   "native_id": "788|2027-03-21T17:00:00+01:00",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "sd-jilm:c77fb76cad2b"
   },
   {
    "title": "Normální debil",

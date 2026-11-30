@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T13:46:26+00:00",
+ "fetched_at": "2026-11-30T16:05:09+00:00",
  "events": [
   {
    "title": "Světlo v Artičoku – Jan Amos Komenský",
@@ -24,30 +24,6 @@
    "lon": null,
    "geo": null,
    "id": "articok-hk:8cc4e1aad5b1"
-  },
-  {
-   "title": "Kam zmizela královna od 19.hodin",
-   "start": "2026-11-26T00:00:00+01:00",
-   "source": "articok-hk",
-   "url": "https://www.articok.cz/kam-zmizela-kralovna-26-11-od-19-hodin/",
-   "end": null,
-   "all_day": true,
-   "place": null,
-   "place_raw": "Hradec Králové",
-   "venue": "Galerie Artičok",
-   "category": null,
-   "native_category": null,
-   "description": "Kam zmizela královna aneb Detektivka v domě pro seniory Autorská detektivní komedie Dity K. Poustecké a pardubického divadla Neruškruh o tom, že důchod nemusí být nuda a přátele lze nalézt i tam, kde byste je nečekali. Dejte si šálek dobré kávy či sklenku lahodného vína a vychutnejte si večer plný smíchu a pohody. Hrají: Zuzana Hýsková Antonín Petr Milan Zlesák Stáňa Franková Režie: Dita K. Poustecká Délka představení 70 minut bez přestávky. Vstupenky se prodávají od 18 hod na místě , nebo si je",
-   "image": "https://www.articok.cz/wp-content/uploads/2026/11/Nahled-na-web-600x600-1.png",
-   "native_id": "10541|2026-11-26T00:00:00+01:00",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "articok-hk:4cca323ff082"
   },
   {
    "title": "JITKA SEDLÁČKOVÁ & PAVEL TÖPFER TALKSHOW od 19.hodin",

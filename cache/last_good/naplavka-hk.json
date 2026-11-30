@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T13:46:24+00:00",
+ "fetched_at": "2026-11-30T16:05:06+00:00",
  "events": [
   {
    "title": "ArtMoment v Náplavce Hradec Králové",
@@ -38,7 +38,7 @@
    "category": null,
    "native_category": "Koncert + party",
    "description": "",
-   "image": "https://naplavkahk.cz/media/3161/medialibrary7hTXod",
+   "image": "https://naplavkahk.cz/media/3161/xmedialibrary7hTXod.pagespeed.ic.7K6wgvJ2F4.jpg",
    "native_id": "https://naplavkahk.cz/udalost/2026-12-19-factorial-orchestra-banda-di-feste",
    "ongoing": false,
    "sources": [],
@@ -98,7 +98,7 @@
    "id": "naplavka-hk:e4c598408ff6"
   },
   {
-   "title": "Na Stojáka - Hradec Králové",
+   "title": "Na Stojáka - Hradec Králové / 18:00",
    "start": "2027-02-24T18:00:00+01:00",
    "source": "naplavka-hk",
    "url": "https://naplavkahk.cz/udalost/2027-02-24-na-stojaka-hradec-kralove",
@@ -110,7 +110,7 @@
    "category": null,
    "native_category": "Stand-up",
    "description": "",
-   "image": "https://naplavkahk.cz/media/3159/medialibraryG1VO5r",
+   "image": "https://naplavkahk.cz/media/3228/xmedialibraryWtM8mY.pagespeed.ic.zXd9DlXT7D.jpg",
    "native_id": "https://naplavkahk.cz/udalost/2027-02-24-na-stojaka-hradec-kralove",
    "ongoing": false,
    "sources": [],
@@ -120,6 +120,30 @@
    "lon": null,
    "geo": null,
    "id": "naplavka-hk:b8e00da3638b"
+  },
+  {
+   "title": "NA STOJÁKA / HRADEC KRÁLOVÉ / 21_00",
+   "start": "2027-02-24T21:00:00+01:00",
+   "source": "naplavka-hk",
+   "url": "https://naplavkahk.cz/udalost/2027-02-24-na-stojaka-hradec-kralove-21-00",
+   "end": null,
+   "all_day": false,
+   "place": null,
+   "place_raw": "Hradec Králové",
+   "venue": "Náplavka kulturní klub",
+   "category": null,
+   "native_category": "Stand-up",
+   "description": "",
+   "image": "https://naplavkahk.cz/media/3229/medialibraryy5vU2d",
+   "native_id": "https://naplavkahk.cz/udalost/2027-02-24-na-stojaka-hradec-kralove-21-00",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "naplavka-hk:c1ef1d44b5c7"
   },
   {
    "title": "Nã KARNEVAL 2027",

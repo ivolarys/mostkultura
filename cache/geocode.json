@@ -111,6 +111,13 @@
   "q": "Bukovina - u hřiště za bytovkou, Pecka, Česko",
   "ts": "2026-10-03T05:09:54+00:00"
  },
+ "cafe black and wine, ul. husova 213|vrchlabi": {
+  "lat": 50.6283675,
+  "lon": 15.6055413,
+  "precision": "venue",
+  "q": "Husova 213, Vrchlabí, Česko",
+  "ts": "2026-11-30T16:07:08+00:00"
+ },
  "cafe epo1, trutnov|trutnov": {
   "lat": 50.57752,
   "lon": 15.9582609,
@@ -1105,6 +1112,13 @@
   "q": "Městské muzeum, Dvůr Králové nad Labem, Česko",
   "ts": "2026-09-12T06:19:21+00:00"
  },
+ "mhd harta – horejsi vrchlabi a zpet|vrchlabi": {
+  "lat": null,
+  "lon": null,
+  "precision": "none",
+  "q": "MHD Harta – Hořejší Vrchlabí a zpět, Vrchlabí, Česko",
+  "ts": "2026-11-30T16:07:08+00:00"
+ },
  "mks lazne belohrad|lazne belohrad": {
   "lat": null,
   "lon": null,
@@ -1160,6 +1174,13 @@
   "precision": "none",
   "q": "Nádražní 471 (zámeček), Vrchlabí, Česko",
   "ts": "2026-11-27T14:18:22+00:00"
+ },
+ "nam. t.g.m., vrchlabi|vrchlabi": {
+  "lat": null,
+  "lon": null,
+  "precision": "none",
+  "q": "nám. T.G.M., Vrchlabí, Česko",
+  "ts": "2026-11-30T16:07:08+00:00"
  },
  "namesti t. g. masaryka|dvur kralove nad labem": {
   "lat": 50.4320774,
@@ -1573,6 +1594,13 @@
   "precision": "venue",
   "q": "Hořejší Vrchlabí, Vrchlabí, Česko",
   "ts": "2026-09-21T21:15:46+00:00"
+ },
+ "start: vrchlabi, namesti tgm|vrchlabi": {
+  "lat": null,
+  "lon": null,
+  "precision": "none",
+  "q": "Start: Vrchlabí, náměstí TGM, Vrchlabí, Česko",
+  "ts": "2026-11-30T16:07:08+00:00"
  },
  "stary pivovar|dvur kralove nad labem": {
   "lat": 50.4313188,
