@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T16:06:23+00:00",
+ "fetched_at": "2026-12-01T23:05:16+00:00",
  "events": [
   {
    "title": "Jakub Smolík: Vánoční koncert - 40 let s vámi",
@@ -192,30 +192,6 @@
    "lon": null,
    "geo": null,
    "id": "goout:aee22441f586"
-  },
-  {
-   "title": "Malý princ, Recitál",
-   "start": "2027-07-11T19:00:00+02:00",
-   "source": "goout",
-   "url": "https://goout.net/cs/maly-princ-recital/szqahqy/",
-   "end": "2027-07-11T23:59:59+02:00",
-   "all_day": false,
-   "place": null,
-   "place_raw": "Kuks",
-   "venue": "Hospitál Kuks",
-   "category": null,
-   "native_category": "concerts, concerts",
-   "description": "Naše ztvárnění není klasickým vyprávěním příběhu Malého prince. Je to originální spojení hudby a slova, které divákovi umožní oddat se své fantazii a pohladí ho na duši. V recitálu exceluje známý herec Jan Cina, který nás provede kouzelným světem, kde vše, co je důležité, je očím neviditelné. Spolu se zpěvačkou Vendulou Příhodovou / Kateřinou Bohatovou představí původní písně od Kryštofa Marka za doprovodu smyčcového kvarteta Unique Quartet a piana.\n\nPředstavení je vhodné pro diváky všech věkový",
-   "image": null,
-   "native_id": "schedule:9629391",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "goout:cd9ab88617c2"
   },
   {
    "title": "Brutal Assault 2027",
