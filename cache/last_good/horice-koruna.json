@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-01T23:03:59+00:00",
+ "fetched_at": "2026-12-03T04:15:11+00:00",
  "events": [
-  {
-   "title": "(Moje) budoucí tchyně",
-   "start": "2026-12-02T19:00:00+01:00",
-   "source": "horice-koruna",
-   "url": "https://www.dum-kultury-koruna.cz/moje-budouci-tchyne",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Dům kultury Koruna",
-   "category": null,
-   "native_category": null,
-   "description": "(Moje) budoucí tchyně Víkend, který měl být klidný, se mění v totální chaos! Dcera přivádí domů partnera, aby ho představila mamince-jenže tahle maminka je ztělesněná ...",
-   "image": "https://www.dum-kultury-koruna.cz/UserFiles/image/!_Predstaveni/01069/posters/tchyne2.jpg",
-   "native_id": "https://www.dum-kultury-koruna.cz/moje-budouci-tchyne",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "horice-koruna:01290c990b0b"
-  },
   {
    "title": "Vánoční burza - gramofonové desky, kazety, CD a DVD",
    "start": "2026-12-05T10:00:00+01:00",

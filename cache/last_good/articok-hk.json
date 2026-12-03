@@ -1,6 +1,30 @@
 {
- "fetched_at": "2026-12-01T23:04:15+00:00",
+ "fetched_at": "2026-12-03T04:15:24+00:00",
  "events": [
+  {
+   "title": "Pohádka O čertovi od 16.00",
+   "start": "2026-12-06T00:00:00+01:00",
+   "source": "articok-hk",
+   "url": "https://www.articok.cz/pohadka-o-certovi-6-12-od-16-00/",
+   "end": null,
+   "all_day": true,
+   "place": null,
+   "place_raw": "Hradec Králové",
+   "venue": "Galerie Artičok",
+   "category": null,
+   "native_category": null,
+   "description": "Nádherný, poetický příběh, který i po letech neztrácí nic ze svého kouzla. Spíš naopak. Za zdánlivě jednoduchým příběhem o lásce, která promění i čerta , se skrývá poklad, který roste s každým přečtením. Děj se odehrává převážně na střechách domů a pokud budete mít po ruce knoflík , kterého se můžete během Knihadýlka chytat, čeká vás v životě spousta štěstí. Kominíci jsou totiž na střechách jako doma a k rozdávání štěstí jako stvoření. Příběh je také o hře světla a stínu v každém z nás . Během n",
+   "image": "https://www.articok.cz/wp-content/uploads/2026/12/O-certovi-1.jpg",
+   "native_id": "10569|2026-12-06T00:00:00+01:00",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "articok-hk:b15a71870dbc"
+  },
   {
    "title": "Světlo v Artičoku – Jan Amos Komenský",
    "start": "2026-12-01T18:00:00+01:00",

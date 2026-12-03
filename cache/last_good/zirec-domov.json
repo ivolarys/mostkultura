@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T23:00:32+00:00",
+ "fetched_at": "2026-12-03T04:11:44+00:00",
  "events": [
   {
    "title": "Česká mše vánoční",
@@ -24,30 +24,6 @@
    "lon": null,
    "geo": null,
    "id": "zirec-domov:c132adff9132"
-  },
-  {
-   "title": "Empowerment v praxi",
-   "start": "2026-12-01T00:00:00+01:00",
-   "source": "zirec-domov",
-   "url": "https://www.domovsvatehojosefa.cz/empowerment-v-praxi",
-   "end": null,
-   "all_day": true,
-   "place": null,
-   "place_raw": null,
-   "venue": "Domov sv. Josefa",
-   "category": null,
-   "native_category": null,
-   "description": "Přednáší Bc. T. Krejsková; Ergoterapeutické principy při péči o klienty, aby mohli dosáhnout co největší nezávislosti a soběstačnosti­.Účastníci budou provedeni postupy, které jim umožní identifikovat a posilovat schopnosti klientů. Důraz je kladen na praktický nácvik ergoterapeutických principů při přímé práci s klienty.",
-   "image": "https://www.domovsvatehojosefa.cz/data/images-article-list/550-2108-rehabilitace-pristrojova-terapie-chytra-rukavice-zdravotni-pobyty-domov-svateho-josefa-milos-salek-img-4863.jpg",
-   "native_id": "2026-12-01|Empowerment v praxi",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "zirec-domov:c39c881bb2c7"
   }
  ]
 }

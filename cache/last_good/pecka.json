@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T23:04:04+00:00",
+ "fetched_at": "2026-12-03T04:15:15+00:00",
  "events": [
   {
    "title": "Smyslohraní",
@@ -192,6 +192,30 @@
    "lon": null,
    "geo": null,
    "id": "pecka:f72bacc3bd0a"
+  },
+  {
+   "title": "Adventní opékání trdelníků",
+   "start": "2026-12-20T17:00:00+01:00",
+   "source": "pecka",
+   "url": "https://www.mestys-pecka.cz/volny-cas/kalendar-akci-1/adventni-opekani-trdelniku-1572_931cs.html",
+   "end": null,
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "Cukrárna Zlatá Pecka",
+   "category": null,
+   "native_category": null,
+   "description": "Opékat se bude před cukrárnou, koledy se budou zpívat u stromečku.",
+   "image": "https://www.mestys-pecka.cz/evt_image.php?img=5466&width=300&v=1796196697",
+   "native_id": "event-1572",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "pecka:4b7dfec66cdc"
   },
   {
    "title": "Silvestrovský běh Kryštofa Haranta",
