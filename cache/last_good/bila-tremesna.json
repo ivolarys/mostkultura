@@ -1,6 +1,30 @@
 {
- "fetched_at": "2026-12-04T05:30:14+00:00",
+ "fetched_at": "2026-12-05T13:40:07+00:00",
  "events": [
+  {
+   "title": "Koncert žáků ZUŠ R. A. Dvorského",
+   "start": "2026-12-12T17:00:00+01:00",
+   "source": "bila-tremesna",
+   "url": "https://www.bilatremesna.cz/volny-cas/kalendar-akci-v-bile-tremesne/koncert-zaku-zus-r-a-dvorskeho-2033_1323cs.html",
+   "end": null,
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": null,
+   "category": null,
+   "native_category": null,
+   "description": "Dne 12. prosince proběhne koncert žáků Základní umělecké školy R. A. Dvorského ve Sboru Jana Amose Komenského v Bílé Třemešné od 17 h.",
+   "image": "https://www.bilatremesna.cz/evt_image.php?img=3459&width=300&v=1796382106",
+   "native_id": "event-2033",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "bila-tremesna:6b9881b5099e"
+  },
   {
    "title": "Adventní benefiční koncert",
    "start": "2026-12-20T18:00:00+01:00",

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T05:33:42+00:00",
+ "fetched_at": "2026-12-05T13:40:43+00:00",
  "events": [
   {
    "title": "Cesty Michala Halvy (Obrazy z let 1993-2026)",
@@ -48,30 +48,6 @@
    "lon": null,
    "geo": null,
    "id": "belohradska-sypka:38b70bf6ef41"
-  },
-  {
-   "title": "Kavárenský kvíz",
-   "start": "2026-12-03T19:00:00+01:00",
-   "source": "belohradska-sypka",
-   "url": "https://www.belohradskasypka.cz/l/pozvanka-na-pub-kviz-v-kavarne-belohradske-sypky/",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Kavárna Bělohradské sýpky",
-   "category": null,
-   "native_category": null,
-   "description": "Zábavný večer plný vědomostních otázek, občerstvení a cen. Kapacita je omezená, proto si své místo rezervujte předem.",
-   "image": null,
-   "native_id": "https://www.belohradskasypka.cz/l/pozvanka-na-pub-kviz-v-kavarne-belohradske-sypky/|2026-12-03T19:00:00+01:00",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "belohradska-sypka:7542b1685f0d"
   },
   {
    "title": "Prezidentský advent 2026",
