@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T13:40:51+00:00",
+ "fetched_at": "2026-12-06T13:55:50+00:00",
  "events": [
   {
    "title": "Výstava obrazů Romana Bartoše",
@@ -24,30 +24,6 @@
    "lon": null,
    "geo": null,
    "id": "klaster-hostinne:8714f082616e"
-  },
-  {
-   "title": "Vánoční jarmark v klášteře se blíží!",
-   "start": "2026-12-05T00:00:00+01:00",
-   "source": "klaster-hostinne",
-   "url": "https://www.klasterhostinne.cz/aktuality-muzeum/vanocni-jarmark-v-klastere-se-blizi",
-   "end": null,
-   "all_day": true,
-   "place": null,
-   "place_raw": null,
-   "venue": null,
-   "category": null,
-   "native_category": "Muzeum",
-   "description": "Patnáctý vánoční jarmark v klášteře se nezadržitelně blíží, těšíme se na vás!",
-   "image": "https://www.klasterhostinne.cz/media/photos/articlem/item/images-607/vanocni-jarmark-v-klastere-se-blizi-t2.jpg",
-   "native_id": "https://www.klasterhostinne.cz/aktuality-muzeum/vanocni-jarmark-v-klastere-se-blizi",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "klaster-hostinne:ea61407e18fe"
   }
  ]
 }
