@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T13:56:26+00:00",
+ "fetched_at": "2026-12-07T16:08:42+00:00",
  "events": [
   {
    "title": "O myších a lidech",
@@ -29,7 +29,7 @@
    "title": "Chlapi sobě",
    "start": "2026-12-08T19:00:00+01:00",
    "source": "klicperovo-divadlo",
-   "url": "https://www.klicperovodivadlo.cz/inscenace/chlapi-sobe",
+   "url": "https://www.klicperovodivadlo.cz/inscenace/chlapi-sobe?t=15873",
    "end": "2026-12-08T20:55:00+01:00",
    "all_day": false,
    "place": "Hradec Králové",
@@ -39,7 +39,7 @@
    "native_category": "Divadlo",
    "description": "Chlapi sobě Hlavní scéna · Hostuje Studio DVA divadlo Frank Pinkus, Kay Kruppa · režie Šimon Caban Hostuje Studio DVA divadlo Hlavní scéna Komedie Host benefiční představení pro Oblastní charitu HK",
    "image": "https://www.klicperovodivadlo.cz/media/20157/gallery/chlapi-sobe-jerry-hasa-01",
-   "native_id": "https://www.klicperovodivadlo.cz/inscenace/chlapi-sobe|2026-12-08T19:00:00+01:00",
+   "native_id": "https://www.klicperovodivadlo.cz/inscenace/chlapi-sobe?t=15873|2026-12-08T19:00:00+01:00",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -47,7 +47,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "klicperovo-divadlo:dcf5a6c524a7"
+   "id": "klicperovo-divadlo:c43666cd52d9"
   },
   {
    "title": "Láska na první pohřeb",
@@ -77,8 +77,8 @@
    "title": "Don Quijote",
    "start": "2026-12-11T10:30:00+01:00",
    "source": "klicperovo-divadlo",
-   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765",
-   "end": null,
+   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15877",
+   "end": "2026-12-11T12:25:00+01:00",
    "all_day": false,
    "place": "Hradec Králové",
    "place_raw": "Hradec Králové",
@@ -87,7 +87,7 @@
    "native_category": "Divadlo",
    "description": "Don Quijote Senioři 4 (10:30) Hlavní scéna · David Drábek David Drábek · režie David Drábek Hlavní scéna Senioři 4 (10:30) Komedie Veřejná generálka",
    "image": "https://www.klicperovodivadlo.cz/media/19970/gallery/don-quijote-fotografie-01-98528",
-   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765|2026-12-11T10:30:00+01:00",
+   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15877|2026-12-11T10:30:00+01:00",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -95,7 +95,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "klicperovo-divadlo:3800146ec0be"
+   "id": "klicperovo-divadlo:35fcd52fea71"
   },
   {
    "title": "50 způsobů, jak se rozejít",
@@ -149,8 +149,8 @@
    "title": "Don Quijote",
    "start": "2026-12-12T19:00:00+01:00",
    "source": "klicperovo-divadlo",
-   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765",
-   "end": null,
+   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15880",
+   "end": "2026-12-12T20:55:00+01:00",
    "all_day": false,
    "place": "Hradec Králové",
    "place_raw": "Hradec Králové",
@@ -159,7 +159,7 @@
    "native_category": "Divadlo",
    "description": "Don Quijote Premiéry Hlavní scéna · David Drábek David Drábek · režie David Drábek Hlavní scéna Premiéry Komedie Premiéra",
    "image": "https://www.klicperovodivadlo.cz/media/19970/gallery/don-quijote-fotografie-01-98528",
-   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765|2026-12-12T19:00:00+01:00",
+   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15880|2026-12-12T19:00:00+01:00",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -167,7 +167,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "klicperovo-divadlo:bc86d6ae3b0c"
+   "id": "klicperovo-divadlo:e667e1d3ee03"
   },
   {
    "title": "Swingové Vánoce",
@@ -221,8 +221,8 @@
    "title": "Don Quijote",
    "start": "2026-12-15T19:00:00+01:00",
    "source": "klicperovo-divadlo",
-   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765",
-   "end": null,
+   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15883",
+   "end": "2026-12-15T20:55:00+01:00",
    "all_day": false,
    "place": "Hradec Králové",
    "place_raw": "Hradec Králové",
@@ -231,7 +231,7 @@
    "native_category": "Divadlo",
    "description": "Don Quijote 5 nej Hlavní scéna · David Drábek David Drábek · režie David Drábek Hlavní scéna 5 nej Komedie",
    "image": "https://www.klicperovodivadlo.cz/media/19970/gallery/don-quijote-fotografie-01-98528",
-   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765|2026-12-15T19:00:00+01:00",
+   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15883|2026-12-15T19:00:00+01:00",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -239,7 +239,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "klicperovo-divadlo:c344f1399a44"
+   "id": "klicperovo-divadlo:382db3233307"
   },
   {
    "title": "Hérečky",
@@ -317,8 +317,8 @@
    "title": "Don Quijote",
    "start": "2026-12-17T19:00:00+01:00",
    "source": "klicperovo-divadlo",
-   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765",
-   "end": null,
+   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15888",
+   "end": "2026-12-17T20:55:00+01:00",
    "all_day": false,
    "place": "Hradec Králové",
    "place_raw": "Hradec Králové",
@@ -327,7 +327,7 @@
    "native_category": "Divadlo",
    "description": "Don Quijote Čtvrtky Hlavní scéna · David Drábek David Drábek · režie David Drábek Hlavní scéna Čtvrtky Komedie",
    "image": "https://www.klicperovodivadlo.cz/media/19970/gallery/don-quijote-fotografie-01-98528",
-   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765|2026-12-17T19:00:00+01:00",
+   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15888|2026-12-17T19:00:00+01:00",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -335,7 +335,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "klicperovo-divadlo:08685f66f708"
+   "id": "klicperovo-divadlo:ed1c234cc559"
   },
   {
    "title": "Kytice",
@@ -437,8 +437,8 @@
    "title": "Don Quijote",
    "start": "2026-12-21T17:30:00+01:00",
    "source": "klicperovo-divadlo",
-   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765",
-   "end": null,
+   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15894",
+   "end": "2026-12-21T19:25:00+01:00",
    "all_day": false,
    "place": "Hradec Králové",
    "place_raw": "Hradec Králové",
@@ -447,7 +447,7 @@
    "native_category": "Divadlo",
    "description": "Don Quijote Senioři 2 Hlavní scéna · David Drábek David Drábek · režie David Drábek Hlavní scéna Senioři 2 Komedie Autobusová linka Pro předplatitele autobusová linka zdarma Poloha",
    "image": "https://www.klicperovodivadlo.cz/media/19970/gallery/don-quijote-fotografie-01-98528",
-   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765|2026-12-21T17:30:00+01:00",
+   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15894|2026-12-21T17:30:00+01:00",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -455,7 +455,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "klicperovo-divadlo:03230e7b46fe"
+   "id": "klicperovo-divadlo:77f2e0912cbe"
   },
   {
    "title": "Hérečky",
@@ -749,8 +749,8 @@
    "title": "Don Quijote",
    "start": "2027-01-08T19:00:00+01:00",
    "source": "klicperovo-divadlo",
-   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765",
-   "end": null,
+   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15921",
+   "end": "2027-01-08T20:55:00+01:00",
    "all_day": false,
    "place": "Hradec Králové",
    "place_raw": "Hradec Králové",
@@ -759,7 +759,7 @@
    "native_category": "Divadlo",
    "description": "Don Quijote Pátky Hlavní scéna · David Drábek David Drábek · režie David Drábek Hlavní scéna Pátky Komedie",
    "image": "https://www.klicperovodivadlo.cz/media/19970/gallery/don-quijote-fotografie-01-98528",
-   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765|2027-01-08T19:00:00+01:00",
+   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15921|2027-01-08T19:00:00+01:00",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -767,7 +767,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "klicperovo-divadlo:07d501a27f8e"
+   "id": "klicperovo-divadlo:746811703ebd"
   },
   {
    "title": "O myších a lidech",
@@ -1373,8 +1373,8 @@
    "title": "Don Quijote",
    "start": "2027-01-26T19:00:00+01:00",
    "source": "klicperovo-divadlo",
-   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765",
-   "end": null,
+   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15942",
+   "end": "2027-01-26T20:55:00+01:00",
    "all_day": false,
    "place": "Hradec Králové",
    "place_raw": "Hradec Králové",
@@ -1383,7 +1383,7 @@
    "native_category": "Divadlo",
    "description": "Don Quijote Hlavní scéna · David Drábek David Drábek · režie David Drábek Hlavní scéna Komedie",
    "image": "https://www.klicperovodivadlo.cz/media/19970/gallery/don-quijote-fotografie-01-98528",
-   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765|2027-01-26T19:00:00+01:00",
+   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15942|2027-01-26T19:00:00+01:00",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1391,7 +1391,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "klicperovo-divadlo:1ae1e0c118c9"
+   "id": "klicperovo-divadlo:92aa23a79f4f"
   },
   {
    "title": "Hérečky",
@@ -1493,8 +1493,8 @@
    "title": "Don Quijote",
    "start": "2027-01-30T19:00:00+01:00",
    "source": "klicperovo-divadlo",
-   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765",
-   "end": null,
+   "url": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15948",
+   "end": "2027-01-30T20:55:00+01:00",
    "all_day": false,
    "place": "Hradec Králové",
    "place_raw": "Hradec Králové",
@@ -1503,7 +1503,7 @@
    "native_category": "Divadlo",
    "description": "Don Quijote Klicperovo zlato Hlavní scéna · David Drábek David Drábek · režie David Drábek Hlavní scéna Klicperovo zlato Komedie",
    "image": "https://www.klicperovodivadlo.cz/media/19970/gallery/don-quijote-fotografie-01-98528",
-   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765|2027-01-30T19:00:00+01:00",
+   "native_id": "https://www.klicperovodivadlo.cz/inscenace/don-quijote-17765?t=15948|2027-01-30T19:00:00+01:00",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1511,7 +1511,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "klicperovo-divadlo:0d139c97977f"
+   "id": "klicperovo-divadlo:64def2fa5de2"
   },
   {
    "title": "Hérečky",

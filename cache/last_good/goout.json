@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T13:56:48+00:00",
+ "fetched_at": "2026-12-07T16:09:05+00:00",
  "events": [
   {
    "title": "Jakub Smolík: Vánoční koncert - 40 let s vámi",
@@ -96,6 +96,30 @@
    "lon": null,
    "geo": null,
    "id": "goout:f6da9c778e18"
+  },
+  {
+   "title": "Rande na slepo",
+   "start": "2027-05-02T19:00:00+02:00",
+   "source": "goout",
+   "url": "https://goout.net/cs/rande-na-slepo/szafnqy/",
+   "end": "2027-05-02T23:59:59+02:00",
+   "all_day": false,
+   "place": null,
+   "place_raw": "Jaroměř",
+   "venue": "Městské kulturní středisko Jaroměř",
+   "category": null,
+   "native_category": "play, play",
+   "description": "**Komedie o seznamování**\n\nRichard a Julie se rozvedli. Oba tak začínají hledat nové životní partnery a rozhodnou se chodit na „schůzky naslepo“. Komedie se tak skládá ze série nečekaných, originálních i ulítlých schůzek, na nichž se ústřední dvojice setkává s různými lidmi. A jak už to z dobrých komediích bývá, nic nejde podle plánu.",
+   "image": null,
+   "native_id": "schedule:9633250",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "goout:c974c0d53fdf"
   },
   {
    "title": "Rock in Jaroměř 2027",

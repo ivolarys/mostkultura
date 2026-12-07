@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-06T13:55:18+00:00",
+ "fetched_at": "2026-12-07T16:05:54+00:00",
  "events": [
-  {
-   "title": "Hej mistře!",
-   "start": "2026-12-06T16:00:00+01:00",
-   "source": "sd-jilm",
-   "url": "https://www.sdjilm.cz/sd-jilm/divadelni-hra/hej-mistre-2025",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "SD Jilm",
-   "category": "divadlo",
-   "native_category": "Divadelní představení",
-   "description": "Vánoční groteska s prvky absurdity. Dva bezdomovci na ulici, dva pastýři na cestě do Betléma, dva Bratři v tricku v nové inscenaci! K tomu vytříbená žonglérská technika, humor a nadsázka, značná dávka absurdity i špetka vánoční nostalgie. Ke kouzlu Vánoc už schází jen popelnice, hromada tašek a … KAPR!",
-   "image": "https://www.sdjilm.cz/storage/app/uploads/public/69a/035/c6b/thumb_905_250_250_0_0_auto.webp",
-   "native_id": "386|2026-12-06T16:00:00+01:00",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "sd-jilm:ffc528c16bdc"
-  },
   {
    "title": "Kanáry, Madeira a Azory – pěške přes hore",
    "start": "2026-12-07T18:00:00+01:00",

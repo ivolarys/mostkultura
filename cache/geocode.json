@@ -1021,6 +1021,13 @@
   "q": "Libotov, Dvůr Králové nad Labem, Česko",
   "ts": "2026-11-25T14:57:41+00:00"
  },
+ "maly sal mestskeho uradu trutnov|trutnov": {
+  "lat": null,
+  "lon": null,
+  "precision": "none",
+  "q": "Malý sál Městského úřadu Trutnov, Trutnov, Česko",
+  "ts": "2026-12-07T16:09:28+00:00"
+ },
  "masarykovo divadlo jicin|jicin": {
   "lat": 50.4357182,
   "lon": 15.3580052,
@@ -1441,6 +1448,13 @@
   "q": "Komenského 1248, Vrchlabí, Česko",
   "ts": "2026-09-12T06:34:41+00:00"
  },
+ "rodinne centrum kopretina, ul. komenskeho 1248|vrchlabi": {
+  "lat": 50.6182463,
+  "lon": 15.6091238,
+  "precision": "venue",
+  "q": "Komenského 1248, Vrchlabí, Česko",
+  "ts": "2026-12-07T16:09:28+00:00"
+ },
  "rodinne centrum kopretina|vrchlabi": {
   "lat": null,
   "lon": null,
@@ -1475,6 +1489,13 @@
   "precision": "venue",
   "q": "Filharmonie Hradec Králové, Hradec Králové, Česko",
   "ts": "2026-09-12T10:20:25+00:00"
+ },
+ "sal zs mladeznicka|trutnov": {
+  "lat": 50.5824233,
+  "lon": 15.8907678,
+  "precision": "venue",
+  "q": "ZŠ Mládežnická, Trutnov, Česko",
+  "ts": "2026-12-07T16:09:28+00:00"
  },
  "sd jilm|jilemnice": {
   "lat": 50.6043663,
@@ -1558,7 +1579,7 @@
   "lon": null,
   "precision": "none",
   "q": "Sportovní hala ZŠ Komenského, Trutnov, Česko",
-  "ts": "2026-09-23T07:00:57+00:00"
+  "ts": "2026-12-07T16:09:28+00:00"
  },
  "sportovni stadion|dvur kralove nad labem": {
   "lat": null,
@@ -1762,6 +1783,13 @@
   "precision": "none",
   "q": "Vrchlabí Přesná adresa bude sdělena při přihlášení., Vrchlabí, Česko",
   "ts": "2026-09-16T14:46:04+00:00"
+ },
+ "vrchlabi, nam. tgm|vrchlabi": {
+  "lat": null,
+  "lon": null,
+  "precision": "none",
+  "q": "nám. TGM, Vrchlabí, Česko",
+  "ts": "2026-12-07T16:09:28+00:00"
  },
  "vykopanej pes – music bar, krkonosska 153|vrchlabi": {
   "lat": 50.6257962,
