@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T16:02:12+00:00",
+ "fetched_at": "2026-12-08T15:50:00+00:00",
  "events": [
   {
    "title": "Vánoční akce v Kocléřově",
@@ -24,6 +24,54 @@
    "lon": null,
    "geo": null,
    "id": "mostek-okoli:fd1e33bf9dd0"
+  },
+  {
+   "title": "Pomoc s daňovými přiznáními",
+   "start": "2027-01-11T08:00:00+01:00",
+   "source": "mostek-okoli",
+   "url": "https://www.mostek.cz/zivot-v-obci/volny-cas/akce-v-okoli/pomoc-s-danovymi-priznanimi-1666_393cs.html",
+   "end": "2027-01-11T17:00:00+01:00",
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "Dvůr Králové n. L.",
+   "category": null,
+   "native_category": "akce pro veřejnost",
+   "description": "",
+   "image": "https://www.mostek.cz/evt_image.php?img=4189&width=500&v=1796723155",
+   "native_id": "event-1666",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "mostek-okoli:f290bc0e5d63"
+  },
+  {
+   "title": "Pomoc s daňovými přiznáními",
+   "start": "2027-01-18T08:00:00+01:00",
+   "source": "mostek-okoli",
+   "url": "https://www.mostek.cz/zivot-v-obci/volny-cas/akce-v-okoli/pomoc-s-danovymi-priznanimi-1666_394cs.html",
+   "end": "2027-01-18T17:00:00+01:00",
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "Dvůr Králové n. L.",
+   "category": null,
+   "native_category": "akce pro veřejnost",
+   "description": "",
+   "image": "https://www.mostek.cz/evt_image.php?img=4189&width=500&v=1796723155",
+   "native_id": "event-1666",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "mostek-okoli:f290bc0e5d63"
   }
  ]
 }

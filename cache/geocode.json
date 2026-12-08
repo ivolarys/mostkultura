@@ -321,6 +321,13 @@
   "q": "Dům s pečovatelskou službou, Pecka, Česko",
   "ts": "2026-11-13T12:45:12+00:00"
  },
+ "dvur kralove n. l.|dvur kralove nad labem": {
+  "lat": 50.4292944,
+  "lon": 15.8164028,
+  "precision": "venue",
+  "q": "Dvůr Králové n. L., Dvůr Králové nad Labem, Česko",
+  "ts": "2026-12-08T15:55:18+00:00"
+ },
  "ekocentrum krtek|vrchlabi": {
   "lat": null,
   "lon": null,

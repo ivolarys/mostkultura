@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-07T16:05:54+00:00",
+ "fetched_at": "2026-12-08T15:53:27+00:00",
  "events": [
-  {
-   "title": "Kanáry, Madeira a Azory – pěške přes hore",
-   "start": "2026-12-07T18:00:00+01:00",
-   "source": "sd-jilm",
-   "url": "https://www.sdjilm.cz/kino-70/prednaska/kanary-madeira-a-azory-peske-pres-hore-2026",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Kino 70",
-   "category": "prednaska",
-   "native_category": "Přednáška",
-   "description": "Člověk nemusí lítat tisíce kilometrů, aby zažil exotiku. Kanáry, Madeira i Azory jsou důkazem toho, že exotiku najdeme i v naší krásné Evropě.",
-   "image": "https://www.sdjilm.cz/storage/app/uploads/public/6a0/c2e/7db/thumb_1231_250_250_0_0_auto.webp",
-   "native_id": "485|2026-12-07T18:00:00+01:00",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "sd-jilm:8a7fb63c1ec4"
-  },
   {
    "title": "Husopas - skutečný příběh muže, který létal s divokými husami",
    "start": "2026-12-09T18:00:00+01:00",
