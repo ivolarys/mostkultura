@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T15:53:55+00:00",
+ "fetched_at": "2026-12-09T18:22:12+00:00",
  "events": [
   {
    "title": "Výstava obrazů Romana Bartoše",
@@ -24,6 +24,30 @@
    "lon": null,
    "geo": null,
    "id": "klaster-hostinne:8714f082616e"
+  },
+  {
+   "title": "VÁNOČNÍ VÝSTAVA BETLÉMŮ",
+   "start": "2026-12-24T00:00:00+01:00",
+   "source": "klaster-hostinne",
+   "url": "https://www.klasterhostinne.cz/aktuality-muzeum/vanocni-vystava-betlemu",
+   "end": null,
+   "all_day": true,
+   "place": null,
+   "place_raw": null,
+   "venue": null,
+   "category": null,
+   "native_category": "Muzeum",
+   "description": "Přijměte pozvání na výstavu betlémů, otevírací dobu naleznete na přiloženém plakátu níže. Vernisáž vánoční výstavy betlémů v klášteře se...",
+   "image": "https://www.klasterhostinne.cz/media/photos/articlem/item/images-608/vernisaz-vanocni-vystavy-betlemu-t2.jpg",
+   "native_id": "https://www.klasterhostinne.cz/aktuality-muzeum/vanocni-vystava-betlemu",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "klaster-hostinne:f7e640d909a3"
   }
  ]
 }

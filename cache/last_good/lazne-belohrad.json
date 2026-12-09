@@ -1,6 +1,30 @@
 {
- "fetched_at": "2026-12-08T15:50:01+00:00",
+ "fetched_at": "2026-12-09T18:17:53+00:00",
  "events": [
+  {
+   "title": "Peru a treky v Andách",
+   "start": "2027-01-08T17:30:00+01:00",
+   "source": "lazne-belohrad",
+   "url": "https://www.lazne-belohrad.cz/kalendar-akci/peru-a-treky-v-andach",
+   "end": null,
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "Knihovna Lázně Bělohrad",
+   "category": null,
+   "native_category": null,
+   "description": "V Cordillera Blanca si užijeme výhledy z Santa Cruz na krásku Alpamayo i na Artensonraju. Připomeneme si také příběh české expedice, která v roce 1970 zahynula pod Huascaránem.",
+   "image": "https://www.lazne-belohrad.cz/image.php?nid=21730&oid=14164256",
+   "native_id": "https://www.lazne-belohrad.cz/kalendar-akci/peru-a-treky-v-andach",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "lazne-belohrad:9356da3332fa"
+  },
   {
    "title": "Předvánoční zpívání na školním dvoře",
    "start": "2026-12-10T16:30:00+01:00",

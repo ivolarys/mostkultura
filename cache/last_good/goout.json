@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T15:55:01+00:00",
+ "fetched_at": "2026-12-09T18:23:19+00:00",
  "events": [
   {
    "title": "Jakub Smolík: Vánoční koncert - 40 let s vámi",
@@ -168,30 +168,6 @@
    "lon": null,
    "geo": null,
    "id": "goout:1792203f56cc"
-  },
-  {
-   "title": "Tady Vary 2026/27 – filmová sezóna s předplatným",
-   "start": "2026-09-23T12:00:01+02:00",
-   "source": "goout",
-   "url": "https://goout.net/cs/tady-vary-2026-27-filmova-sezona-s-predplatnym/szdlkky/",
-   "end": "2027-06-09T23:59:00+02:00",
-   "all_day": true,
-   "place": null,
-   "place_raw": "Jičín – Pražské Předměstí",
-   "venue": "Biograf Český ráj",
-   "category": null,
-   "native_category": "festivals, festivals",
-   "description": "*Tady Vary 2026/27* je filmová sezóna s předplatným. Do českých kin přináší festivalovou atmosféru a 10 skvělých filmů v předpremiéře. Z desítek zapojených kin si vyberete své nejbližší nebo nejoblíbenější. Pořídíte si výhodné předplatné (3 z 10 filmů máte zdarma) a před začátkem sezóny si v kalendáři vyznačíte 10 večerů mezi zářím 2026 a červnem 2027. Jednou měsíčně se projdete po červeném koberci a užijete si předpremiéru jednoho z nejzajímavějších současných snímků. Spolu s vámi budou film ve",
-   "image": null,
-   "native_id": "schedule:9537778",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "goout:77883a7eca9f"
   },
   {
    "title": "Tady Vary 2026/27 – jarní předplatné",

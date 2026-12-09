@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T15:53:42+00:00",
+ "fetched_at": "2026-12-09T18:21:48+00:00",
  "events": [
   {
    "title": "Modré hory",
@@ -29,7 +29,7 @@
    "title": "Funky Xmas",
    "start": "2026-12-26T20:00:00+01:00",
    "source": "klub-kus",
-   "url": "https://www.kulturaturnov.cz/program/hudba/funky-xmas",
+   "url": "https://www.kulturaturnov.cz/program/kus/funky-xmas-26",
    "end": null,
    "all_day": false,
    "place": null,
@@ -39,7 +39,7 @@
    "native_category": null,
    "description": "Funk Corporation na Štěpána odehraje svůj tradiční vánoční koncert, tentokrát jako benefici.",
    "image": "https://www.kulturaturnov.cz/data/photogallery/img_5795_thumb_45239.JPG",
-   "native_id": "https://www.kulturaturnov.cz/program/hudba/funky-xmas|2026-12-26T20:00:00+01:00",
+   "native_id": "https://www.kulturaturnov.cz/program/kus/funky-xmas-26|2026-12-26T20:00:00+01:00",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -47,7 +47,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "klub-kus:f0e604a3d4c6"
+   "id": "klub-kus:c1625a15417d"
   },
   {
    "title": "FD Band",
