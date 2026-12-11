@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T20:06:45+00:00",
+ "fetched_at": "2026-12-11T21:21:45+00:00",
  "events": [
   {
    "title": "Výstava obrazů Romana Bartoše",
@@ -48,30 +48,6 @@
    "lon": null,
    "geo": null,
    "id": "klaster-hostinne:f7e640d909a3"
-  },
-  {
-   "title": "Dnes odpoledne je klášter pro veřejnost uzavřen",
-   "start": "2026-12-10T00:00:00+01:00",
-   "source": "klaster-hostinne",
-   "url": "https://www.klasterhostinne.cz/aktuality-muzeum/dnes-odpoledne-je-klaster-pro-verejnost-uzavren",
-   "end": null,
-   "all_day": true,
-   "place": null,
-   "place_raw": null,
-   "venue": null,
-   "category": null,
-   "native_category": "Muzeum",
-   "description": "Dne 10. 12. 2026 odpoledne je klášter pro veřejnost uzavřen.",
-   "image": "https://www.klasterhostinne.cz/media/photos/articlem/item/images-610/dnes-odpoledne-je-klaster-pro-verejnost-uzavren-t2.jpg",
-   "native_id": "https://www.klasterhostinne.cz/aktuality-muzeum/dnes-odpoledne-je-klaster-pro-verejnost-uzavren",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "klaster-hostinne:109263236fc2"
   }
  ]
 }
