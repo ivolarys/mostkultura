@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-12T20:03:21+00:00",
+ "fetched_at": "2026-12-13T19:30:02+00:00",
  "events": [
-  {
-   "title": "DIVOVÁNOCE 2026",
-   "start": "2026-12-12T00:00:00+01:00",
-   "source": "valdstejnska-lodzie",
-   "url": "https://valdstejnskalodzie.cz/program/divovanoce-2026",
-   "end": null,
-   "all_day": true,
-   "place": null,
-   "place_raw": null,
-   "venue": "Valdštejnská lodžie",
-   "category": null,
-   "native_category": null,
-   "description": "Netradiční adventní akce pro celou rodinu v areálu Valdštejnské lodžie.✧ VYPRODÁNO ✧ Kapacita akce je již naplněna. Děkujeme vám za velký zájem!",
-   "image": null,
-   "native_id": "https://valdstejnskalodzie.cz/program/divovanoce-2026",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "valdstejnska-lodzie:721b155553b9"
-  },
   {
    "title": "Vánoční zpívání v Lodžii",
    "start": "2026-12-18T17:00:00+01:00",
