@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T21:27:35+00:00",
+ "fetched_at": "2026-12-16T00:39:48+00:00",
  "events": [
   {
    "title": "Peru a treky v Andách",
@@ -240,30 +240,6 @@
    "lon": null,
    "geo": null,
    "id": "lazne-belohrad:96e1e6cdcd7f"
-  },
-  {
-   "title": "Obcovanci, mediáni, duchaři aneb Spiritismus v Podkrkonoší",
-   "start": "2026-12-14T18:00:00+01:00",
-   "source": "lazne-belohrad",
-   "url": "https://www.lazne-belohrad.cz/kalendar-akci/obcovanci-mediani-duchari-aneb-spiritismus-v-podkrkonosi",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "MKS Lázně Bělohrad",
-   "category": null,
-   "native_category": "Přednáška",
-   "description": "Cyklus Tajemných příběhů dlouhých večerů pokračuje... tentokrát přednáší novopacký rodák Jaromír Typlt. Sál MÚ od 18:00.",
-   "image": "https://www.lazne-belohrad.cz/image.php?nid=21730&oid=14071089",
-   "native_id": "https://www.lazne-belohrad.cz/kalendar-akci/obcovanci-mediani-duchari-aneb-spiritismus-v-podkrkonosi",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "lazne-belohrad:5835618b3b74"
   },
   {
    "title": "Výstava Cesty Michala Halvy (Obrazy z let 1993-2026)",

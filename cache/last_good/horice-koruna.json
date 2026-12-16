@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-14T21:31:18+00:00",
+ "fetched_at": "2026-12-16T00:43:44+00:00",
  "events": [
-  {
-   "title": "DASHA s kapelou",
-   "start": "2026-12-15T19:00:00+01:00",
-   "source": "horice-koruna",
-   "url": "https://www.dum-kultury-koruna.cz/dasha-s-kapelou",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Dům kultury Koruna",
-   "category": null,
-   "native_category": null,
-   "description": "DASHA s kapelou Koncert populární zpěvačky v DK Koruna proběhne 15.12.2026 v 19.00 Vstupenky na https://goout.net/cs/listky/dasha-and-pajky-pajk/gktmb/?_gl=1*12j020e*_up*MQ..*_ga*NjczMTk5NTI2LjE3ODM2OTAwOTQ.*_ga_1NH4XYLBBD*czE3ODM2OTAwOTQkbzEkZzEkdDE3ODM2OTAwOTYkajU4JGwwJGgw DASHA ...",
-   "image": "https://www.dum-kultury-koruna.cz/UserFiles/image/!_Predstaveni/01061/posters/paIcwg.jpg",
-   "native_id": "https://www.dum-kultury-koruna.cz/dasha-s-kapelou",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "horice-koruna:cc3e5535a822"
-  },
   {
    "title": "Karamel a JS Band",
    "start": "2026-12-19T19:00:00+01:00",

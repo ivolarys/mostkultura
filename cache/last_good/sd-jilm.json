@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-14T21:31:03+00:00",
+ "fetched_at": "2026-12-16T00:43:28+00:00",
  "events": [
-  {
-   "title": "Pitevna",
-   "start": "2026-12-15T19:00:00+01:00",
-   "source": "sd-jilm",
-   "url": "https://www.sdjilm.cz/sd-jilm/divadelni-hra/pitevna-2026",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "SD Jilm",
-   "category": "divadlo",
-   "native_category": "Divadelní představení",
-   "description": "Rozverná komedie se skvělým hereckým obsazením.",
-   "image": "https://www.sdjilm.cz/storage/app/uploads/public/69a/02d/3fc/thumb_895_250_250_0_0_auto.webp",
-   "native_id": "385|2026-12-15T19:00:00+01:00",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "sd-jilm:cc68044ea183"
-  },
   {
    "title": "Benefiční koncert ZUŠ",
    "start": "2026-12-16T18:00:00+01:00",
