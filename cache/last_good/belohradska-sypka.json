@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T00:43:48+00:00",
+ "fetched_at": "2026-12-16T15:41:47+00:00",
  "events": [
   {
    "title": "Cesty Michala Halvy (Obrazy z let 1993-2026)",
@@ -72,6 +72,30 @@
    "lon": null,
    "geo": null,
    "id": "belohradska-sypka:ac3f22697d6f"
+  },
+  {
+   "title": "Radujme se, veselme se!",
+   "start": "2026-12-20T15:00:00+01:00",
+   "source": "belohradska-sypka",
+   "url": "https://www.lazne-belohrad.cz/kalendar-akci/radujme-se-veselme-se",
+   "end": null,
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "Kavárna Bělohradské sýpky",
+   "category": null,
+   "native_category": null,
+   "description": "Loutková pohádka pro děti od čtyř do deseti let. Hraje divadlo U staré herečky. Pořádá MKS Lázně Bělohrad.",
+   "image": null,
+   "native_id": "https://www.lazne-belohrad.cz/kalendar-akci/radujme-se-veselme-se|2026-12-20T15:00:00+01:00",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "belohradska-sypka:22b1642881a3"
   },
   {
    "title": "Novoroční Galakoncert v Bělohradské sýpce",
