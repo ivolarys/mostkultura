@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T15:47:08+00:00",
+ "fetched_at": "2026-12-17T11:27:05+00:00",
  "events": [
   {
    "title": "Jakub Smolík: Vánoční koncert - 40 let s vámi",
@@ -264,30 +264,6 @@
    "lon": null,
    "geo": null,
    "id": "goout:f005c546d82c"
-  },
-  {
-   "title": "Prague Cello Quartet",
-   "start": "2026-12-16T19:00:00+01:00",
-   "source": "goout",
-   "url": "https://goout.net/cs/prague-cello-quartet/szkynky/",
-   "end": "2026-12-16T23:59:59+01:00",
-   "all_day": false,
-   "place": null,
-   "place_raw": "Jičín – Valdické Předměstí",
-   "venue": "Masarykovo divadlo Jičín",
-   "category": null,
-   "native_category": "concerts, concerts",
-   "description": "Prague Cello Quartet je soubor čtyř muzikantů hrajících v originální úpravě nejznámější muzikálové melodie *(Jesus Star Superstar, Bídníci, Moulin Rouge* nebo *Fantom opery),* filmové hity, populární skladby (Queen, Coldplay) i klasickou hudbu. Tentokrát se představí v Jičíně.",
-   "image": null,
-   "native_id": "schedule:9539985",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "goout:510f8fe3d780"
   },
   {
    "title": "Dalibor Janda: Galakoncert Hurikán 365 dní",

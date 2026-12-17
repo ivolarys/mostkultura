@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T15:36:44+00:00",
+ "fetched_at": "2026-12-17T11:14:18+00:00",
  "events": [
   {
    "title": "Adventní benefiční koncert",
@@ -48,6 +48,30 @@
    "lon": null,
    "geo": null,
    "id": "bila-tremesna:454ecd011bc1"
+  },
+  {
+   "title": "Tříkrálová sbírka v obci Bílá Třemešná",
+   "start": "2027-01-09T08:00:00+01:00",
+   "source": "bila-tremesna",
+   "url": "https://www.bilatremesna.cz/volny-cas/kalendar-akci-v-bile-tremesne/trikralova-sbirka-v-obci-bila-tremesna-2041_1331cs.html",
+   "end": null,
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": null,
+   "category": null,
+   "native_category": null,
+   "description": "Tříkrálová sbírka v obci Bílá Třemešná - na návštěvu tří králů u vás doma se můžete těšit v sobotu 9. ledna 2027.",
+   "image": "https://www.bilatremesna.cz/evt_image.php?img=3467&width=300&v=1797500114",
+   "native_id": "event-2041",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "bila-tremesna:63e54c85b53b"
   },
   {
    "title": "Obecní ples",
