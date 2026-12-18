@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-17T11:27:05+00:00",
+ "fetched_at": "2026-12-18T10:55:16+00:00",
  "events": [
-  {
-   "title": "Jakub Smolík: Vánoční koncert - 40 let s vámi",
-   "start": "2026-12-17T19:00:00+01:00",
-   "source": "goout",
-   "url": "https://goout.net/cs/jakub-smolik-vanocni-koncert-40-let-s-vami/szanmfy/",
-   "end": "2026-12-17T23:59:59+01:00",
-   "all_day": false,
-   "place": null,
-   "place_raw": "Jaroměř",
-   "venue": "Městské kulturní středisko Jaroměř",
-   "category": null,
-   "native_category": "concerts, concerts",
-   "description": "Jakub Smolík vystoupí s kapelou 17. prosince 2026 v Městském divadle Jaroměř.",
-   "image": null,
-   "native_id": "schedule:9460950",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "goout:5a11a563ea47"
-  },
   {
    "title": "Úvěr",
    "start": "2027-01-22T19:00:00+01:00",

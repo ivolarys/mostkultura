@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-17T11:14:18+00:00",
+ "fetched_at": "2026-12-18T10:46:13+00:00",
  "events": [
-  {
-   "title": "548. koncert Kruhu přátel hudby",
-   "start": "2026-12-17T19:00:00+01:00",
-   "source": "bila-tremesna-okoli",
-   "url": "https://www.bilatremesna.cz/volny-cas/kalendar-akci-v-okoli/548-koncert-kruhu-pratel-hudby-2025_1315cs.html",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": null,
-   "category": null,
-   "native_category": null,
-   "description": "Srdečně vás zveme na další akci Kruhu přátel hudby, který se uskuteční ve čtvrtek 17. prosince 2026 od 19:00 hodin v Hankově domě v Dvoře Králové nad Labem. Tentokrát se můžete těšit na baletní představení Labutí jezero.",
-   "image": "https://www.bilatremesna.cz/evt_image.php?img=3451&width=300&v=1796225857",
-   "native_id": "event-2025",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "bila-tremesna-okoli:b605da5a1683"
-  },
   {
    "title": "Maňásková pohádka v knihovně",
    "start": "2026-12-19T14:00:00+01:00",
