@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-18T10:45:43+00:00",
+ "fetched_at": "2026-12-19T10:16:16+00:00",
  "events": [
-  {
-   "title": "Vánoční koncert v Mostku",
-   "start": "2026-12-18T18:00:00+01:00",
-   "source": "mostek",
-   "url": "https://www.mostek.cz/zivot-v-obci/volny-cas/kam-za-kulturou/vanocni-koncert-v-mostku-1641_386cs.html",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Kaple sv. Anny",
-   "category": null,
-   "native_category": "akce pro veřejnost",
-   "description": "",
-   "image": "https://www.mostek.cz/evt_image.php?img=4149&width=500&v=1792653794",
-   "native_id": "event-1641",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "mostek:7ad8bbae4c08"
-  },
   {
    "title": "Betlémské světlo v sobotu 19. 12. 2026 v Mostku",
    "start": "2026-12-19T17:00:00+01:00",

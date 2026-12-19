@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-18T10:45:52+00:00",
+ "fetched_at": "2026-12-19T10:16:25+00:00",
  "events": [
-  {
-   "title": "Basketbalové utkání KARY Trutnov vs. Žabiny Brno",
-   "start": "2026-12-18T18:30:00+01:00",
-   "source": "trutnov",
-   "url": "https://www.trutnov.cz/dre-cs/82592-basketbalove-utkani-kary-trutnov-vs-zabiny-brno.html",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Sportovní hala ZŠ Komenského",
-   "category": null,
-   "native_category": "Sportovní akce",
-   "description": "",
-   "image": "https://www.trutnov.cz/galerie/2316076_116_150.png",
-   "native_id": "https://www.trutnov.cz/dre-cs/82592-basketbalove-utkani-kary-trutnov-vs-zabiny-brno.html",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "trutnov:968a733e911a"
-  },
   {
    "title": "Betlémské světlo v Trutnově",
    "start": "2026-12-20T17:00:00+01:00",

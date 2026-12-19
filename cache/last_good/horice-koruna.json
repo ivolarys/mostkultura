@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T10:51:07+00:00",
+ "fetched_at": "2026-12-19T10:24:19+00:00",
  "events": [
   {
    "title": "Karamel a JS Band",
@@ -146,6 +146,54 @@
    "id": "horice-koruna:69e1355dbc39"
   },
   {
+   "title": "I motýli jsou volní",
+   "start": "2027-02-16T19:00:00+01:00",
+   "source": "horice-koruna",
+   "url": "https://www.dum-kultury-koruna.cz/i-motyli-jsou-volni",
+   "end": null,
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "Dům kultury Koruna",
+   "category": null,
+   "native_category": null,
+   "description": "Mladý muž potká atraktivní sousedku... Kolikrát se už podobný námět objevil na divadelních jevištích a na filmových plátnech? Jenže tenhle ...",
+   "image": "https://www.dum-kultury-koruna.cz/UserFiles/image/!_Predstaveni/01083/posters/998p.jpg",
+   "native_id": "https://www.dum-kultury-koruna.cz/i-motyli-jsou-volni",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "horice-koruna:0ef67de9514a"
+  },
+  {
+   "title": "Ples Automoto klubu Hořice",
+   "start": "2027-02-27T20:00:00+01:00",
+   "source": "horice-koruna",
+   "url": "https://www.dum-kultury-koruna.cz/ples-automoto-klubu-horice",
+   "end": null,
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "Dům kultury Koruna",
+   "category": null,
+   "native_category": null,
+   "description": "Tradiční ples AMK Hořice DK Koruna 27.2.2027 ve 20.00 k tanci hraje skupina LEJDIES vstupenky v restauraci Staré časy od 11.ledna 2027 ...",
+   "image": "https://www.dum-kultury-koruna.cz/UserFiles/image/!_Predstaveni/01084/posters/Ples-AMK2027.jpg",
+   "native_id": "https://www.dum-kultury-koruna.cz/ples-automoto-klubu-horice",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "horice-koruna:98493837832d"
+  },
+  {
    "title": "Oslík Voslík",
    "start": "2027-03-07T16:00:00+01:00",
    "source": "horice-koruna",
@@ -168,6 +216,30 @@
    "lon": null,
    "geo": null,
    "id": "horice-koruna:a24d98a3ceb6"
+  },
+  {
+   "title": "Vraždy, vraždy, vraždičky",
+   "start": "2027-03-18T19:00:00+01:00",
+   "source": "horice-koruna",
+   "url": "https://www.dum-kultury-koruna.cz/vrazdy-vrazdy-vrazdicky",
+   "end": null,
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "Dům kultury Koruna",
+   "category": null,
+   "native_category": null,
+   "description": "\"Od bezděčného cizoložství je k bezděčné vraždě, zdá se, jen malý snadný krůček… Mnohem těžší je ale pak odstranit tělo oběti...\" Komedie s detektivním nádechem ...",
+   "image": "https://www.dum-kultury-koruna.cz/UserFiles/image/!_Predstaveni/01085/posters/vrazdy.jpg",
+   "native_id": "https://www.dum-kultury-koruna.cz/vrazdy-vrazdy-vrazdicky",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "horice-koruna:82fa3ee95391"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T10:46:13+00:00",
+ "fetched_at": "2026-12-19T10:17:58+00:00",
  "events": [
   {
    "title": "Maňásková pohádka v knihovně",
@@ -24,30 +24,6 @@
    "lon": null,
    "geo": null,
    "id": "bila-tremesna-okoli:fccaaba49a5c"
-  },
-  {
-   "title": "Adventní dílničky",
-   "start": "2026-12-19T15:00:00+01:00",
-   "source": "bila-tremesna-okoli",
-   "url": "https://www.bilatremesna.cz/volny-cas/kalendar-akci-v-okoli/adventni-dilnicky-2023_1313cs.html",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": null,
-   "category": null,
-   "native_category": null,
-   "description": "Na náměstí T. G. Masaryka proběhne 19. prosince 2026 od 15 h akce s názvem Betlémské světlo, vytvoříte si vlastní lucerničku a můžete si v ní domů odnést betlémské světlo.",
-   "image": "https://www.bilatremesna.cz/evt_image.php?img=3449&width=300&v=1796225540",
-   "native_id": "event-2023",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "bila-tremesna-okoli:d365ecb50d92"
   },
   {
    "title": "Adventní koncert",
@@ -336,30 +312,6 @@
    "lon": null,
    "geo": null,
    "id": "bila-tremesna-okoli:7339978ff1f7"
-  },
-  {
-   "title": "Folk večery v Bastiónu",
-   "start": "2026-10-23T00:00:00+02:00",
-   "source": "bila-tremesna-okoli",
-   "url": "https://www.bilatremesna.cz/volny-cas/kalendar-akci-v-okoli/folk-vecery-v-bastionu-1982_1275cs.html",
-   "end": "2026-12-18T23:59:00+01:00",
-   "all_day": true,
-   "place": null,
-   "place_raw": null,
-   "venue": null,
-   "category": null,
-   "native_category": null,
-   "description": "Umělecká kolonie Bastion No. IV v Josefově zve na sérii folk večerů, které probíhají od října do prosince 2026. Každý večer začíná v 19:00.",
-   "image": "https://www.bilatremesna.cz/evt_image.php?img=3303&width=300&v=1793608669",
-   "native_id": "event-1982",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "bila-tremesna-okoli:7b6eb0051272"
   }
  ]
 }
