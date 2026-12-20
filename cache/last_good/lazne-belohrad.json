@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T10:16:18+00:00",
+ "fetched_at": "2026-12-20T10:21:31+00:00",
  "events": [
   {
    "title": "DOJDI S KOŠEM …Karkulko! - loutková pohádka",
@@ -336,30 +336,6 @@
    "lon": null,
    "geo": null,
    "id": "lazne-belohrad:5e5bbc7fd9e5"
-  },
-  {
-   "title": "ADVENTNÍ KONCERT Carpe musicam voce feminea",
-   "start": "2026-12-19T18:00:00+01:00",
-   "source": "lazne-belohrad",
-   "url": "https://www.lazne-belohrad.cz/kalendar-akci/adventni-koncert-carpe-musicam-voce-feminea",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Římskokatolická farnost Lázně Bělohrad",
-   "category": null,
-   "native_category": "Advent, Koncert",
-   "description": "Přijďte se na chvíli zastavit a prožít večer plný čisté hudební radosti. V kostele Všech svatých od 18:00.",
-   "image": "https://www.lazne-belohrad.cz/image.php?nid=21730&oid=13986245",
-   "native_id": "https://www.lazne-belohrad.cz/kalendar-akci/adventni-koncert-carpe-musicam-voce-feminea",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "lazne-belohrad:96e1e6cdcd7f"
   },
   {
    "title": "Výstava Cesty Michala Halvy (Obrazy z let 1993-2026)",

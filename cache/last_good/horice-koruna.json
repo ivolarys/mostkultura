@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-19T10:24:19+00:00",
+ "fetched_at": "2026-12-20T10:26:53+00:00",
  "events": [
-  {
-   "title": "Karamel a JS Band",
-   "start": "2026-12-19T19:00:00+01:00",
-   "source": "horice-koruna",
-   "url": "https://www.dum-kultury-koruna.cz/karamel-a-js-band",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Dům kultury Koruna",
-   "category": null,
-   "native_category": null,
-   "description": "DK Koruna 19.12.2026 v 19.00 Návrat rockové legendy !!! V polovině sedmdesátých let se kytarista, skladatel a zpěvák Pavel Klas (1957-2011) spojil se svými kamarády a v pražských Vysočanech ...",
-   "image": "https://www.dum-kultury-koruna.cz/UserFiles/image/!_Predstaveni/01075/posters/karamel-1.jpg",
-   "native_id": "https://www.dum-kultury-koruna.cz/karamel-a-js-band",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "horice-koruna:584008a24605"
-  },
   {
    "title": "Zdeněk Izer",
    "start": "2027-01-07T19:00:00+01:00",

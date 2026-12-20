@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-19T10:16:16+00:00",
+ "fetched_at": "2026-12-20T10:21:29+00:00",
  "events": [
-  {
-   "title": "Betlémské světlo v sobotu 19. 12. 2026 v Mostku",
-   "start": "2026-12-19T17:00:00+01:00",
-   "source": "mostek",
-   "url": "https://www.mostek.cz/zivot-v-obci/volny-cas/kam-za-kulturou/betlemske-svetlo-v-sobotu-19-12-2026-v-mostku-1669_395cs.html",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Centrum obce Mostek, Mostek",
-   "category": null,
-   "native_category": "akce pro celou rodinu",
-   "description": "",
-   "image": "https://www.mostek.cz/evt_image.php?img=4192&width=500&v=1797226894",
-   "native_id": "event-1669",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "mostek:f7844f08ed2f"
-  },
   {
    "title": "Fotbalový ples FK Mostek",
    "start": "2027-01-22T20:00:00+01:00",
