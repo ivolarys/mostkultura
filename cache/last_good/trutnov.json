@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-20T10:21:38+00:00",
+ "fetched_at": "2026-12-21T12:14:47+00:00",
  "events": [
-  {
-   "title": "Betlémské světlo v Trutnově",
-   "start": "2026-12-20T17:00:00+01:00",
-   "source": "trutnov",
-   "url": "https://www.trutnov.cz/dre-cs/82106-betlemske-svetlo-v-trutnove.html",
-   "end": "2026-12-20T18:00:00+01:00",
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Krakonošovo náměstí, Trutnov",
-   "category": null,
-   "native_category": "Ostatní",
-   "description": "",
-   "image": "https://www.trutnov.cz/galerie/2310957_150_106.png",
-   "native_id": "https://www.trutnov.cz/dre-cs/82106-betlemske-svetlo-v-trutnove.html",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "trutnov:dc7f0ddbf23c"
-  },
   {
    "title": "Vesmírné středy",
    "start": "2026-12-09T10:00:00+01:00",

@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-20T10:21:58+00:00",
+ "fetched_at": "2026-12-21T12:14:56+00:00",
  "events": [
-  {
-   "title": "Adventní benefiční koncert",
-   "start": "2026-12-20T18:00:00+01:00",
-   "source": "bila-tremesna",
-   "url": "https://www.bilatremesna.cz/volny-cas/kalendar-akci-v-bile-tremesne/adventni-beneficni-koncert-2010_1301cs.html",
-   "end": null,
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": null,
-   "category": null,
-   "native_category": null,
-   "description": "Benefiční koncert na podporu Sboru J. A. Komenského se koná v neděli 20. prosince od 18 h. Přijďte si zazpívat vánoční koledy s Carpe Musicam a jejich hudebním doprovodem Golden Sax (žáci ZUŠ R. A. Dvorského).",
-   "image": "https://www.bilatremesna.cz/evt_image.php?img=3435&width=300&v=1796115736",
-   "native_id": "event-2010",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "bila-tremesna:bd106cccea89"
-  },
   {
    "title": "Betlém v restauraci U Kaiserů",
    "start": "2026-11-24T14:25:00+01:00",

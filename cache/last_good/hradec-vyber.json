@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-20T10:27:21+00:00",
+ "fetched_at": "2026-12-21T12:16:00+00:00",
  "events": [
   {
    "title": "ZUZANĚ NAVAROVÉ DO NEBES",
    "start": "2026-12-22T19:30:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet641",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet341",
    "end": "2026-12-22T20:50:00+01:00",
    "all_day": false,
    "place": null,
@@ -15,7 +15,7 @@
    "native_category": "Koncert",
    "description": "Koncert věnovaný výjimečné ženě, zpěvačce, skladatelce a textařce. Unikátní projekt nabízí publiku nové aranže písní Zuzany Navarové, které ožívají v originálním a citlivém podání uznávané zpěvačky, kapely RAZAM a hradeckých filharmoniků. Navazuje tak na diváky i kritikou velmi oceňovaného představení Klicperova divadla s názvem A pak usnu a vstanu. Zpěv doplní William Valerián. O subtilní i velkolepé aranže písní se postaral Radek Doležal. Iva Marešová, William Valerián RAZAM Členové Filharmoni",
    "image": null,
-   "native_id": "#textdet641|2026-12-22",
+   "native_id": "#textdet341|2026-12-22",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -23,13 +23,13 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:36eb001b8bab"
+   "id": "hradec-vyber:25c9a7472f05"
   },
   {
    "title": "STŘEDEČNÍ VEČERNÍ PROGRAM",
    "start": "2026-12-23T18:30:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet721",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet421",
    "end": "2026-12-23T20:00:00+01:00",
    "all_day": false,
    "place": null,
@@ -39,7 +39,7 @@
    "native_category": "Přednáška a beseda",
    "description": "Voyager V digitálním planetáriu se nejprve podíváme na aktuální noční oblohu bez světelného znečištění. Následně podnikneme virtuální cestu do vesmíru. V poslední části programu zhlédneme celooblohovou filmovou projekci Voyager. Film vypráví vzrušující příběh o nejpozoruhodnější vesmírné misi v historii lidstva. V roce 1977 byly vypuštěny dvě kosmické sondy, aby prozkoumaly nejvzdálenější planety Sluneční soustavy: Jupiter, Saturn, Uran a Neptun spolu s jejich měsíci. Obě kosmické lodi velmi obo",
    "image": null,
-   "native_id": "#textdet721|2026-12-23",
+   "native_id": "#textdet421|2026-12-23",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -47,13 +47,13 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:bb0b7aabf56c"
+   "id": "hradec-vyber:b493d208acbb"
   },
   {
    "title": "Planetárium pro nejmenší s pohádkou",
    "start": "2026-12-28T13:30:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet1061",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet761",
    "end": "2026-12-28T14:30:00+01:00",
    "all_day": false,
    "place": null,
@@ -63,7 +63,7 @@
    "native_category": "Pro děti",
    "description": "Se zvířátky o vesmíru Pořad, který je svým obsahem i délkou uzpůsoben pro nejmenší návštěvníky. V digitálním planetáriu se nejprve podíváme na hvězdnou oblohu a prohlédneme si souhvězdí. Druhá část programu bude věnována pohádce Se zvířátky o vesmíru . Unikátní kombinace loutek vedených brněnskými herci a virtuálního světa stvořeného brněnskými grafiky zavede malé i velké diváky do snového světa jedné polozapomenuté raketové základny. Ba co víc, stačí se odrazit a najednou se ocitnete ve vesmíru",
    "image": null,
-   "native_id": "#textdet1061|2026-12-28",
+   "native_id": "#textdet761|2026-12-28",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -71,13 +71,13 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:547576a378d4"
+   "id": "hradec-vyber:bf164fade3b9"
   },
   {
    "title": "Prázdninový odpolední program pro děti s pohádkou",
    "start": "2026-12-28T15:30:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet1081",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet781",
    "end": "2026-12-28T17:00:00+01:00",
    "all_day": false,
    "place": null,
@@ -87,7 +87,7 @@
    "native_category": "Pro děti",
    "description": "3-2-1 START! V digitálním planetáriu se nejprve podíváme na hvězdnou oblohu a souhvězdí. Následně se proletíme vesmírem. V poslední části programu se podíváme na astronomickou pohádku 3-2-1 START! Křeček Elon najde na své zahrádce robota, který spadl z vesmírné lodi. Ta se ale chystá brzy odletět. Podaří se Elonovi překonat všechny fyzikální překážky, aby dostal robota do vesmíru včas? Délka 90 minut. Pořad vhodný pro diváky od 8 let v doprovodu dospělé osoby. Změna programu vyhrazena. Upozorňuj",
    "image": null,
-   "native_id": "#textdet1081|2026-12-28",
+   "native_id": "#textdet781|2026-12-28",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -95,13 +95,13 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:5088fd1ecf89"
+   "id": "hradec-vyber:12ed4af4993f"
   },
   {
    "title": "Předsilvestrovský kvíz pro děti",
    "start": "2026-12-29T15:00:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet1161",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet861",
    "end": "2026-12-29T16:00:00+01:00",
    "all_day": false,
    "place": null,
@@ -111,7 +111,7 @@
    "native_category": "Pro děti",
    "description": "Máte rádi záhady, kvízy, tipovačky a pokusy? Tak si přijďte zasoutěžit, pobavit se a užít si vesmírný „předsilvestr“ v digitálním planetáriu! Čeká vás vyvážená směs fascinujících astrofaktů nejen s vánoční a silvestrovskou tématikou i zábavný kvíz o drobné ceny. Chytrý telefon vezměte s sebou! Délka 60 minut. Pořad je vhodný pro diváky ve věku od 5 do 10 let v doprovodu dospělé osoby. Změna programu vyhrazena. Upozorňujeme, že z bezpečnostních důvodů není možné vstupovat do sálu digitálního plan",
    "image": null,
-   "native_id": "#textdet1161|2026-12-29",
+   "native_id": "#textdet861|2026-12-29",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -119,13 +119,13 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:f84efb53edf3"
+   "id": "hradec-vyber:772832bacdc4"
   },
   {
    "title": "Předsilvestrovský kvíz",
    "start": "2026-12-29T18:00:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet1181",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet881",
    "end": "2026-12-29T19:30:00+01:00",
    "all_day": false,
    "place": null,
@@ -135,7 +135,7 @@
    "native_category": "Koncert",
    "description": "Máte rádi záhady, kvízy, tipovačky a pokusy? Tak si přijďte zasoutěžit, pobavit se a užít si vesmírný „předsilvestr“ v digitálním planetáriu! Čeká vás vyvážená směs fascinujících astrofaktů nejen s vánoční a silvestrovskou tématikou i zábavný kvíz o drobné ceny. Chytrý telefon vezměte s sebou! Délka 90 minut. Pořad je vhodný pro dospělé a starší děti (od 10 let). Změna programu vyhrazena. Upozorňujeme, že z bezpečnostních důvodů není možné vstupovat do sálu digitálního planetária po zahájení pro",
    "image": null,
-   "native_id": "#textdet1181|2026-12-29",
+   "native_id": "#textdet881|2026-12-29",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -143,13 +143,13 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:e9f6a6b6f5d8"
+   "id": "hradec-vyber:aee0f7ab250a"
   },
   {
    "title": "Prázdninový odpolední program pro děti s pohádkou",
    "start": "2026-12-30T15:30:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet1221",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet921",
    "end": "2026-12-30T17:00:00+01:00",
    "all_day": false,
    "place": null,
@@ -159,7 +159,7 @@
    "native_category": "Pro děti",
    "description": "3-2-1 START! V digitálním planetáriu se nejprve podíváme na hvězdnou oblohu a souhvězdí. Následně se proletíme vesmírem. V poslední části programu se podíváme na astronomickou pohádku 3-2-1 START! Křeček Elon najde na své zahrádce robota, který spadl z vesmírné lodi. Ta se ale chystá brzy odletět. Podaří se Elonovi překonat všechny fyzikální překážky, aby dostal robota do vesmíru včas? Délka 90 minut. Pořad vhodný pro diváky od 8 let v doprovodu dospělé osoby. Změna programu vyhrazena. Upozorňuj",
    "image": null,
-   "native_id": "#textdet1221|2026-12-30",
+   "native_id": "#textdet921|2026-12-30",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -167,13 +167,13 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:246ed653e82a"
+   "id": "hradec-vyber:1b1795e78a7e"
   },
   {
    "title": "SILVESTROVSKÝ KONCERT",
    "start": "2026-12-30T18:00:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet1281",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet981",
    "end": "2026-12-30T19:30:00+01:00",
    "all_day": false,
    "place": null,
@@ -183,7 +183,7 @@
    "native_category": "Koncert",
    "description": "Mimořádné koncerty Silvestrovský koncert Salonní orchestr Filharmonie Hradec Králové Lucie Silkenová soprán Robin Červinek baryton Michaela Rózsa Růžičková dirigentka",
    "image": null,
-   "native_id": "#textdet1281|2026-12-30",
+   "native_id": "#textdet981|2026-12-30",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -191,13 +191,13 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:e5acc21d6314"
+   "id": "hradec-vyber:498bec17c9d7"
   },
   {
    "title": "STŘEDEČNÍ VEČERNÍ PROGRAM",
    "start": "2026-12-30T18:30:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet1301",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet1001",
    "end": "2026-12-30T20:00:00+01:00",
    "all_day": false,
    "place": null,
@@ -207,7 +207,7 @@
    "native_category": "Přednáška a beseda",
    "description": "Voyager V digitálním planetáriu se nejprve podíváme na aktuální noční oblohu bez světelného znečištění. Následně podnikneme virtuální cestu do vesmíru. V poslední části programu zhlédneme celooblohovou filmovou projekci Voyager. Film vypráví vzrušující příběh o nejpozoruhodnější vesmírné misi v historii lidstva. V roce 1977 byly vypuštěny dvě kosmické sondy, aby prozkoumaly nejvzdálenější planety Sluneční soustavy: Jupiter, Saturn, Uran a Neptun spolu s jejich měsíci. Obě kosmické lodi velmi obo",
    "image": null,
-   "native_id": "#textdet1301|2026-12-30",
+   "native_id": "#textdet1001|2026-12-30",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -215,13 +215,13 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:693e4ea246bf"
+   "id": "hradec-vyber:f57384b14d82"
   },
   {
    "title": "SILVESTROVSKÝ KONCERT",
    "start": "2026-12-31T15:00:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet1341",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet1041",
    "end": "2026-12-31T16:30:00+01:00",
    "all_day": false,
    "place": null,
@@ -231,7 +231,7 @@
    "native_category": "Koncert",
    "description": "Mimořádné koncerty Silvestrovský koncert Salonní orchestr Filharmonie Hradec Králové Lucie Silkenová soprán Robin Červinek baryton Michaela Rózsa Růžičková dirigentka",
    "image": null,
-   "native_id": "#textdet1341|2026-12-31",
+   "native_id": "#textdet1041|2026-12-31",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -239,13 +239,13 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:22b7d0cbc99a"
+   "id": "hradec-vyber:1b0c5e4aee3b"
   },
   {
    "title": "SILVESTROVSKÝ KONCERT",
    "start": "2026-12-31T15:00:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet1361",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=12&rok=2026#textdet1061",
    "end": "2026-12-31T16:30:00+01:00",
    "all_day": false,
    "place": null,
@@ -255,7 +255,7 @@
    "native_category": "Koncert",
    "description": "Mimořádné koncerty Silvestrovský koncert Salonní orchestr Filharmonie Hradec Králové Lucie Silkenová soprán Robin Červinek baryton Michaela Rózsa Růžičková dirigentka",
    "image": null,
-   "native_id": "#textdet1361|2026-12-31",
+   "native_id": "#textdet1061|2026-12-31",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -263,7 +263,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:d39b0b04df3e"
+   "id": "hradec-vyber:ca1d08a45275"
   },
   {
    "title": "ODPOLEDNÍ PROGRAM PRO DĚTI",
@@ -1133,7 +1133,7 @@
    "title": "Kvak a Žbluňk",
    "start": "2027-01-31T10:00:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=1&rok=2027#textdet3101",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=1&rok=2027#textdet3081",
    "end": "2027-01-31T10:45:00+01:00",
    "all_day": false,
    "place": null,
@@ -1143,7 +1143,7 @@
    "native_category": "Pro děti",
    "description": "Pohádky v Adalu Úsměvné a hřejivé vyprávění o dvou kamarádech, zeleném žabákovi Kvakovi a hnědém ropušákovi Žbluňkovi, a o jejich drobných příhodách a patáliích. Pohádka je volně zpracovaná podle knižní předlohy Arnolda Lobela. Účinkuje Divadlo Tondy Novotného, představení je vhodné pro děti od tří let. Každý divák, dětský od dvou let i dospělý, musí mít platnou vstupenku. Děti do dvou let mají vstup zdarma, ale nemají nárok na vlastní sedadlo. Představení jsou určena především dětem, které již ",
    "image": null,
-   "native_id": "#textdet3101|2027-01-31",
+   "native_id": "#textdet3081|2027-01-31",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1151,7 +1151,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:3de965aea600"
+   "id": "hradec-vyber:e104d7a8e988"
   },
   {
    "title": "NA VÁNOCE BUDU GAY",
@@ -1493,7 +1493,7 @@
    "title": "Martin Loew: Madagaskar",
    "start": "2027-02-22T18:00:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=2&rok=2027#textdet1121",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=2&rok=2027#textdet1101",
    "end": "2027-02-22T20:00:00+01:00",
    "all_day": false,
    "place": null,
@@ -1503,7 +1503,7 @@
    "native_category": "Přednáška a beseda",
    "description": "cestovatelská diashow Tento pořad je součástí seriálu čtyř diashow Martina Loewa, na který si můžete pořídit výhodné předplatné . Ostrov skotačivých lemurů, záhadných chameleonů, věkovitých baobabů a srdečných domorodců. Dobrodružné putování přes hory, řeky, pralesy i savany: hliněné vesnice, zvědavé děti, strašidelná skalní města i romantické pláže s palmami. Ostrov Madagaskar vás uchvátí od prvního okamžiku: V úžasu zůstanete stát před tisíciletými baobaby. Bez hlesu sledujete roztomilé lemury",
    "image": null,
-   "native_id": "#textdet1121|2027-02-22",
+   "native_id": "#textdet1101|2027-02-22",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1511,13 +1511,13 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:7c2a870e4dc2"
+   "id": "hradec-vyber:f08a88b13aa3"
   },
   {
    "title": "Operetní galakoncert",
    "start": "2027-02-25T19:00:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=2&rok=2027#textdet1241",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=2&rok=2027#textdet1221",
    "end": "2027-02-25T20:30:00+01:00",
    "all_day": false,
    "place": null,
@@ -1527,7 +1527,7 @@
    "native_category": "Koncert",
    "description": "Koncertní řada ZELENÁ /Z3/ J. Strauss ml., Lehár, Kálmán Karolína Levková soprán Tadeáš Hoza baryton Filharmonie Hradec Králové Jiří Habart dirigent",
    "image": null,
-   "native_id": "#textdet1241|2027-02-25",
+   "native_id": "#textdet1221|2027-02-25",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1535,13 +1535,13 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:706e68f6ef2b"
+   "id": "hradec-vyber:b545cc3c00e4"
   },
   {
    "title": "ÚČA MUSÍ PRYČ!",
    "start": "2027-02-26T19:00:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=2&rok=2027#textdet1321",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=2&rok=2027#textdet1301",
    "end": "2027-02-26T20:30:00+01:00",
    "all_day": false,
    "place": null,
@@ -1551,7 +1551,7 @@
    "native_category": null,
    "description": "divadelní komedie uvádí Ag. ŽIDEK ÚČA MUSÍ PRYČ autor: Lutz Hubner režie: Thomas Zielinski produkce: Divadlo VERZE hrají: Igor Chmela, David Prachař, Linda Rybová, Petra Špalková, Jana Janěková ml. a Kristýna Frejová Emoce vřou, v prvním pololetí se známky dětí rapidně zhoršily, atmosféra ve třídě je špatná, navíc čekají děti po pololetí přestupové zkoušky na osmiletá gymnázia. Kdo za známky nese zodpovědnost? Samozřejmě učitelka! A proto je nutné ji ihned odvolat. Pět rodičů je pět rozdílných c",
    "image": null,
-   "native_id": "#textdet1321|2027-02-26",
+   "native_id": "#textdet1301|2027-02-26",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1559,13 +1559,13 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:427d5f97d4ea"
+   "id": "hradec-vyber:4166008bea3a"
   },
   {
    "title": "Improvizační duel - československý",
    "start": "2027-02-28T17:00:00+01:00",
    "source": "hradec-vyber",
-   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=2&rok=2027#textdet1441",
+   "url": "https://www.hkinfo.cz/cs/kalendar-akci.html?mesic=2&rok=2027#textdet1421",
    "end": "2027-02-28T18:30:00+01:00",
    "all_day": false,
    "place": null,
@@ -1575,7 +1575,7 @@
    "native_category": "Koncert",
    "description": "Koncertní řada KRÁLOVSKÁ ČERVENÁ /Č4/ Improvizace na téma Okolo Hradce Bako Symfonietta na čs. státní hymnu Martínek Triptych na píseň Ach, synku, synku Improvizace na téma z publika Improvizace pro osm končetin Martin Bako varhany Karel Martínek varhany 16.00 hodin beseda o programu (Café Filharmonie) Umění improvizace (rozhovor Václava Metoděje Uhlíře s Martinem Bakem a Karlem Martínkem, návrhy témat k improvizaci z publika)",
    "image": null,
-   "native_id": "#textdet1441|2027-02-28",
+   "native_id": "#textdet1421|2027-02-28",
    "ongoing": false,
    "sources": [],
    "urls": [],
@@ -1583,7 +1583,7 @@
    "lat": null,
    "lon": null,
    "geo": null,
-   "id": "hradec-vyber:68073bdc0dc1"
+   "id": "hradec-vyber:4faa946db37f"
   }
  ]
 }
