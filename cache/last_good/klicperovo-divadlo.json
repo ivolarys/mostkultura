@@ -1,6 +1,30 @@
 {
- "fetched_at": "2026-12-22T12:04:18+00:00",
+ "fetched_at": "2026-12-23T11:52:23+00:00",
  "events": [
+  {
+   "title": "Zpívání u Betlémského světla",
+   "start": "2026-12-23T18:00:00+01:00",
+   "source": "klicperovo-divadlo",
+   "url": "https://www.klicperovodivadlo.cz/inscenace/zpivani-u-betlemskeho-svetla",
+   "end": "2026-12-23T19:00:00+01:00",
+   "all_day": false,
+   "place": "Hradec Králové",
+   "place_raw": "Hradec Králové",
+   "venue": "Klicperovo divadlo, Dlouhá 99/9",
+   "category": null,
+   "native_category": "Divadlo",
+   "description": "Zpívání u Betlémského světla Hlavní scéna Hlavní scéna Venku před hlavní budovou Klicperova divadla. Pořádá Skautský institut v Hradci.",
+   "image": "https://www.klicperovodivadlo.cz/media/20686/gallery/betlemske-svetlo-skautska-lucerna",
+   "native_id": "https://www.klicperovodivadlo.cz/inscenace/zpivani-u-betlemskeho-svetla|2026-12-23T18:00:00+01:00",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "klicperovo-divadlo:a3cf9a34abd0"
+  },
   {
    "title": "A pak usnu a vstanu",
    "start": "2026-12-28T19:00:00+01:00",

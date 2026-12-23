@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T12:03:11+00:00",
+ "fetched_at": "2026-12-23T11:49:38+00:00",
  "events": [
   {
    "title": "IRISH SESSION XIII.",
@@ -24,6 +24,30 @@
    "lon": null,
    "geo": null,
    "id": "valdstejnska-lodzie:f675b389e42c"
+  },
+  {
+   "title": "Čtení Čtvrtka ve čtvrtek v Café Loggie",
+   "start": "2027-02-04T16:00:00+01:00",
+   "source": "valdstejnska-lodzie",
+   "url": "https://valdstejnskalodzie.cz/program/cteni-ctvrtka-ve-ctvrtek-v-cafe-loggie",
+   "end": null,
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "Valdštejnská lodžie",
+   "category": null,
+   "native_category": null,
+   "description": "Krátké čtení z pohádkových příběhů Václava Čtvrtka.Předčítá David Malý / Vstup zdarma.",
+   "image": "https://valdstejnskalodzie.cz/media/pages/program/cteni-ctvrtka-ve-ctvrtek-v-cafe-loggie/58b4a16be3-1798026356/davil-ik-200x200-q60.jpg",
+   "native_id": "https://valdstejnskalodzie.cz/program/cteni-ctvrtka-ve-ctvrtek-v-cafe-loggie",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "valdstejnska-lodzie:bdbeb6a9c563"
   },
   {
    "title": "AKCE ROSOMÁK / Naivní divadlo Liberec",

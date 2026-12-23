@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-22T11:59:51+00:00",
+ "fetched_at": "2026-12-23T11:46:16+00:00",
  "events": [
-  {
-   "title": "Vesmírné středy",
-   "start": "2026-12-09T10:00:00+01:00",
-   "source": "trutnov",
-   "url": "https://www.trutnov.cz/dre-cs/82092-vesmirne-stredy.html",
-   "end": "2026-12-23T10:00:00+01:00",
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "Kino Vesmír",
-   "category": null,
-   "native_category": "Kino",
-   "description": "",
-   "image": "https://www.trutnov.cz/galerie/2310442_150_94.jpg",
-   "native_id": "https://www.trutnov.cz/dre-cs/82092-vesmirne-stredy.html",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "trutnov:4245142c36e3"
-  },
   {
    "title": "Vánoční bohoslužby",
    "start": "2026-12-24T16:00:00+01:00",
