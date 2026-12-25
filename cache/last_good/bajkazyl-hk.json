@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T11:57:26+00:00",
+ "fetched_at": "2026-12-25T11:49:22+00:00",
  "events": [
   {
    "title": "STUZ M.P.",
@@ -1824,6 +1824,30 @@
    "lon": null,
    "geo": null,
    "id": "bajkazyl-hk:23bb87561448"
+  },
+  {
+   "title": "Lednová výzva DopraceNaKole.cz",
+   "start": "2027-01-11T08:00:00+01:00",
+   "source": "bajkazyl-hk",
+   "url": "https://bajkazylhk.cz/akce/lednova-vyzva-dopracenakole-cz-20270111-0700",
+   "end": "2027-01-11T20:00:00+01:00",
+   "all_day": false,
+   "place": null,
+   "place_raw": "Hradec Králové",
+   "venue": "Bajkazyl Hradec Králové",
+   "category": null,
+   "native_category": null,
+   "description": "Lednová výzva Do práce na kole je zaměřena na jednotlivce, kteří koketují s celoročním dopravováním se do práce „na vlastní pohon” a nebo tak již činí. Výzva v délce jednoho týdne je zdarma a koná se 11. – 17. 1. 2027. Registrace startují 14. 12. 2026 Registrace zdarma: https://dpnk.dopracenakole.cz/#/login Pravidla: https://dopracenakole.cz/o-vyzve/pravidla-lednove-vyzvy",
+   "image": "https://i.ibb.co/Mk1J16VN/images.jpg",
+   "native_id": "cko64e9n6kr3ab9p6lj3eb9k65gj6bb165h6ab9o68s38cpn6kp3cor268@google.com",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "bajkazyl-hk:96b71b54c716"
   },
   {
    "title": "ZADAX | Jan Grňo x Tuulacult allnighter",
