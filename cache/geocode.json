@@ -706,6 +706,13 @@
   "q": "KD Střelnice – malý sál, Vrchlabí, Česko",
   "ts": "2026-10-28T10:53:12+00:00"
  },
+ "kd strelnice – parkoviste, vancurova 378|vrchlabi": {
+  "lat": 50.6309963,
+  "lon": 15.6106488,
+  "precision": "venue",
+  "q": "Vančurova 378, Vrchlabí, Česko",
+  "ts": "2026-12-27T11:29:15+00:00"
+ },
  "kd strelnice – velky sal vancurova 378, vrchlabi|vrchlabi": {
   "lat": null,
   "lon": null,
@@ -726,6 +733,13 @@
   "precision": "venue",
   "q": "Vančurova 378, Vrchlabí, Česko",
   "ts": "2026-09-12T06:34:41+00:00"
+ },
+ "kd strelnice, vancurova 378|vrchlabi": {
+  "lat": 50.6309963,
+  "lon": 15.6106488,
+  "precision": "venue",
+  "q": "Vančurova 378, Vrchlabí, Česko",
+  "ts": "2026-12-27T11:29:15+00:00"
  },
  "kd v bele u pecky, pecka|pecka": {
   "lat": null,
