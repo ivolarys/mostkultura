@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T13:03:24+00:00",
+ "fetched_at": "2026-12-30T12:16:02+00:00",
  "events": [
   {
    "title": "STUZ M.P.",
@@ -1824,6 +1824,30 @@
    "lon": null,
    "geo": null,
    "id": "bajkazyl-hk:23bb87561448"
+  },
+  {
+   "title": "Víčko - Barkas punk - Doladíme v Hradci Králové",
+   "start": "2027-01-09T19:30:00+01:00",
+   "source": "bajkazyl-hk",
+   "url": "https://bajkazylhk.cz/akce/vicko-barkas-punk-doladime-v-hradci-kralove-20270109-1830",
+   "end": "2027-01-09T22:30:00+01:00",
+   "all_day": false,
+   "place": null,
+   "place_raw": "Hradec Králové",
+   "venue": "Bajkazyl Hradec Králové",
+   "category": null,
+   "native_category": null,
+   "description": "Událost: https://facebook.com/events/s/vicko-barkas-punk-doladime-v-h/1709514973942201/ 📅 SOBOTA 9. 1. '27 🔥 VÍČKO Energická pop & punk kapela z Brna. České texty, zpěv se míchá s prvky rapu. Nově zpívá i holka. Kombinace lehkosti a lyriky popu s energií a rytmem punku. V Bajkazylu podruhé! 💘 ⁌ fb: [https://www.facebook.com/vickoband](https://www.facebook.com/vickoband?__cft__[0]=AZi2tB2JJ30wNjR70HFRDdo4L6vozjOU8y6q-JfDHzOjjIkfy6QEjz9mnE1vCSVA5Hc2YrBHKkZslaMtr1k2EXf0Ce43SkqD8B_aF91GnDqvU-u3fm7sb",
+   "image": "https://i.ibb.co/pB6VqN9S/fb-e-VENT-v-ko.jpg",
+   "native_id": "68bfvgm2gtkn93na5u75kpge7n@google.com",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "bajkazyl-hk:0a3953c89b30"
   },
   {
    "title": "Lednová výzva DopraceNaKole.cz",

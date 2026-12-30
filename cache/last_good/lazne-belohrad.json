@@ -1,6 +1,30 @@
 {
- "fetched_at": "2026-12-29T12:58:34+00:00",
+ "fetched_at": "2026-12-30T12:10:22+00:00",
  "events": [
+  {
+   "title": "Cestovatelské promítání v Jičíně",
+   "start": "2027-01-09T12:00:00+01:00",
+   "source": "lazne-belohrad",
+   "url": "https://www.lazne-belohrad.cz/kalendar-akci/cestovatelske-promitani-v-jicine",
+   "end": "2027-01-09T18:00:00+01:00",
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "Hoška Tour",
+   "category": null,
+   "native_category": null,
+   "description": "V poledne se vydáme mezi štíty Dolomit, po obědě až do Austrálie a odpoledne třeba na kole do Julských Alp. Čeká vás devět vyprávění s fotografiemi z cest.",
+   "image": "https://www.lazne-belohrad.cz/image.php?nid=21730&oid=14237265",
+   "native_id": "https://www.lazne-belohrad.cz/kalendar-akci/cestovatelske-promitani-v-jicine",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "lazne-belohrad:6d11a677624d"
+  },
   {
    "title": "MASOPUST - lidová tradice",
    "start": "2027-02-06T13:00:00+01:00",
