@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T12:13:57+00:00",
+ "fetched_at": "2026-12-31T12:45:05+00:00",
  "events": [
   {
    "title": "6 zemí jižní Afriky",
@@ -101,7 +101,7 @@
    "title": "Myslivecký ples",
    "start": "2027-01-23T20:00:00+01:00",
    "source": "sd-jilm",
-   "url": "https://www.sdjilm.cz/sd-jilm/ples/myslivecky-ples-2026-2",
+   "url": "https://www.sdjilm.cz/sd-jilm/ples/myslivecky-ples-2027",
    "end": null,
    "all_day": false,
    "place": null,
@@ -109,7 +109,7 @@
    "venue": "SD Jilm",
    "category": null,
    "native_category": "Ples",
-   "description": "Srdečně vás zveme na Myslivecký ples v Jilemnici!",
+   "description": "Přijďte si užít nezapomenutelný večer plný hudby, tance, dobrého jídla a skvělé zábavy. Těšit se můžete na vynikající zvěřinové speciality, bohatou tombolu a živou hudbu v podání kapely SONET, která vás nenechá dlouho sedět.Předprodej místenek u p. Noska na tel. 602 626 259 nebo v Informačním centru Jilemnice.Ať už jste příznivci myslivosti, milovníci tance nebo se jen rádi bavíte v dobré společnosti, tento večer je tu právě pro vás! Přijďte s přáteli, užijte si jedinečnou atmosféru a protančete s námi noc!",
    "image": "https://www.sdjilm.cz/storage/app/uploads/public/6b2/a43/8b5/thumb_2118_250_250_0_0_auto.webp",
    "native_id": "821|2027-01-23T20:00:00+01:00",
    "ongoing": false,
@@ -192,6 +192,30 @@
    "lon": null,
    "geo": null,
    "id": "sd-jilm:546f9b2786a8"
+  },
+  {
+   "title": "Maturitní ples",
+   "start": "2027-02-05T19:00:00+01:00",
+   "source": "sd-jilm",
+   "url": "https://www.sdjilm.cz/sd-jilm/ples/maturitni-ples-2027",
+   "end": null,
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "SD Jilm",
+   "category": null,
+   "native_category": "Ples",
+   "description": "Maturitní třídy SŠSE Nová Paka a Vrchlabí Vás srdečně zvou maturanty, jejich rodiny, přítele, pedagogy a širokou veřejnost k účasti na maturitním plese. Bohatý program bude zahájen v 19 hodin, následovat bude předtančení a šerpování. Celým večerem bude hudebně provázet kapela Kontakt, od 23 hod. pak DJ Amentis.Více informací naleznete zde.",
+   "image": "https://www.sdjilm.cz/storage/app/uploads/public/6b3/638/980/thumb_2127_250_250_0_0_auto.webp",
+   "native_id": "825|2027-02-05T19:00:00+01:00",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "sd-jilm:ef1321d1414b"
   },
   {
    "title": "Kaleidoskop XXVII",
