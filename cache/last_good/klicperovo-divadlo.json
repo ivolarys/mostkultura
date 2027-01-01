@@ -1,30 +1,6 @@
 {
- "fetched_at": "2026-12-31T12:46:22+00:00",
+ "fetched_at": "2027-01-01T13:12:54+00:00",
  "events": [
-  {
-   "title": "Láska na první pohřeb",
-   "start": "2026-12-31T18:00:00+01:00",
-   "source": "klicperovo-divadlo",
-   "url": "https://www.klicperovodivadlo.cz/inscenace/laska-na-prvni-pohreb?t=15902",
-   "end": "2026-12-31T20:10:00+01:00",
-   "all_day": false,
-   "place": "Hradec Králové",
-   "place_raw": "Hradec Králové",
-   "venue": "Klicperovo divadlo, Dlouhá 99/9",
-   "category": null,
-   "native_category": "Divadlo",
-   "description": "Láska na první pohřeb Hlavní scéna · Tomáš Dianiška Tomáš Dianiška · režie Tomáš Dianiška Hlavní scéna Hudební Komedie 15+ Mezi svátky Silvestrovské představení",
-   "image": "https://www.klicperovodivadlo.cz/media/338/gallery/laska-na-prvni-pohreb-fotografie-01-86995",
-   "native_id": "https://www.klicperovodivadlo.cz/inscenace/laska-na-prvni-pohreb?t=15902|2026-12-31T18:00:00+01:00",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "klicperovo-divadlo:a8eae81bd745"
-  },
   {
    "title": "Arabela",
    "start": "2027-01-06T14:30:00+01:00",
@@ -1608,6 +1584,30 @@
    "lon": null,
    "geo": null,
    "id": "klicperovo-divadlo:ab6997bc2b3f"
+  },
+  {
+   "title": "Tomáš Klus – Racek Tour 2027",
+   "start": "2027-03-17T19:00:00+01:00",
+   "source": "klicperovo-divadlo",
+   "url": "https://www.klicperovodivadlo.cz/inscenace/tomas-klus-racek-tour-2027",
+   "end": "2027-03-17T20:30:00+01:00",
+   "all_day": false,
+   "place": "Hradec Králové",
+   "place_raw": "Hradec Králové",
+   "venue": "Klicperovo divadlo, Dlouhá 99/9",
+   "category": null,
+   "native_category": "Koncert",
+   "description": "Tomáš Klus – Racek Tour 2027 Hlavní scéna · Tomáš Klus a Cílová skupina Tomáš Klus a Cílová skupina Hlavní scéna Koncert Cena vstupenky při nákupu do 31. 12. 2026 je 1 000 Kč. Od 1. 1. 2027 je cena 1 500 Kč.",
+   "image": "https://www.klicperovodivadlo.cz/media/20357/gallery/tomas-klus-racek-tour-2027",
+   "native_id": "https://www.klicperovodivadlo.cz/inscenace/tomas-klus-racek-tour-2027|2027-03-17T19:00:00+01:00",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "klicperovo-divadlo:6f744b25f7a4"
   }
  ]
 }

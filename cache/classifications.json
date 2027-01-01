@@ -3175,6 +3175,14 @@
   "place": "Hradec Králové",
   "ts": "2026-10-27T10:07:02+00:00"
  },
+ "hradec-vyber:06830f088234": {
+  "category": "divadlo",
+  "confidence": 0.99,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Hradec Králové",
+  "ts": "2027-01-01T13:13:35+00:00"
+ },
  "hradec-vyber:069a3802711d": {
   "category": "divadlo",
   "confidence": 0.99,
@@ -5607,6 +5615,14 @@
   "place": "Hradec Králové",
   "ts": "2026-11-17T13:53:08+00:00"
  },
+ "hradec-vyber:8267339d9098": {
+  "category": "divadlo",
+  "confidence": 0.95,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Hradec Králové",
+  "ts": "2027-01-01T13:13:35+00:00"
+ },
  "hradec-vyber:8375c647e5b3": {
   "category": "divadlo",
   "confidence": 0.99,
@@ -7975,6 +7991,14 @@
   "place": "Úpice",
   "ts": "2026-11-05T12:51:54+00:00"
  },
+ "josefov-kolonie:00d986532fec": {
+  "category": "deti",
+  "confidence": 0.85,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Josefov",
+  "ts": "2027-01-01T13:13:32+00:00"
+ },
  "josefov-kolonie:0371191f9d1b": {
   "category": "deti",
   "confidence": 0.99,
@@ -7999,6 +8023,14 @@
   "place": "Josefov",
   "ts": "2026-10-02T05:10:47+00:00"
  },
+ "josefov-kolonie:0656becaa8f5": {
+  "category": "jine",
+  "confidence": 0.48,
+  "model": "gpt-6-luna",
+  "needs_review": true,
+  "place": null,
+  "ts": "2027-01-01T13:13:35+00:00"
+ },
  "josefov-kolonie:06b2b5443cc3": {
   "category": "deti",
   "confidence": 0.83,
@@ -8006,6 +8038,14 @@
   "needs_review": false,
   "place": "Josefov",
   "ts": "2026-11-01T11:33:11+00:00"
+ },
+ "josefov-kolonie:0dceeb3d7978": {
+  "category": "deti",
+  "confidence": 0.85,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Josefov",
+  "ts": "2027-01-01T13:13:32+00:00"
  },
  "josefov-kolonie:121e117056b7": {
   "category": "jine",
@@ -8030,6 +8070,14 @@
   "needs_review": false,
   "place": "Josefov",
   "ts": "2026-12-01T23:05:43+00:00"
+ },
+ "josefov-kolonie:2083144954be": {
+  "category": "jine",
+  "confidence": 0.75,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Josefov",
+  "ts": "2027-01-01T13:13:32+00:00"
  },
  "josefov-kolonie:2a1dbec5aa05": {
   "category": "deti",
@@ -8062,6 +8110,14 @@
   "needs_review": false,
   "place": "Josefov",
   "ts": "2026-10-02T05:10:47+00:00"
+ },
+ "josefov-kolonie:2fbc72a7d4e5": {
+  "category": "deti",
+  "confidence": 0.85,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Josefov",
+  "ts": "2027-01-01T13:13:32+00:00"
  },
  "josefov-kolonie:364018b36207": {
   "category": "vystava",
@@ -8143,6 +8199,14 @@
   "place": "Josefov",
   "ts": "2026-10-02T05:10:47+00:00"
  },
+ "josefov-kolonie:6aa28a4162f8": {
+  "category": "koncert",
+  "confidence": 0.62,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Josefov",
+  "ts": "2027-01-01T13:13:32+00:00"
+ },
  "josefov-kolonie:73e463bfaea1": {
   "category": "film",
   "confidence": 0.96,
@@ -8167,6 +8231,22 @@
   "place": "Josefov",
   "ts": "2026-10-01T05:12:19+00:00"
  },
+ "josefov-kolonie:79b658bdf384": {
+  "category": "jine",
+  "confidence": 0.75,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Josefov",
+  "ts": "2027-01-01T13:13:32+00:00"
+ },
+ "josefov-kolonie:7c4b8d2a454c": {
+  "category": "film",
+  "confidence": 0.85,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Josefov",
+  "ts": "2027-01-01T13:13:32+00:00"
+ },
  "josefov-kolonie:7eefae8a97dc": {
   "category": "deti",
   "confidence": 0.64,
@@ -8174,6 +8254,22 @@
   "needs_review": false,
   "place": "Josefov",
   "ts": "2026-12-01T23:05:43+00:00"
+ },
+ "josefov-kolonie:7f6d251648b6": {
+  "category": "prednaska",
+  "confidence": 0.72,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Josefov",
+  "ts": "2027-01-01T13:13:32+00:00"
+ },
+ "josefov-kolonie:82617fd28606": {
+  "category": "deti",
+  "confidence": 0.85,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Josefov",
+  "ts": "2027-01-01T13:13:32+00:00"
  },
  "josefov-kolonie:8919acccbc54": {
   "category": "prednaska",
@@ -8191,6 +8287,14 @@
   "place": "Josefov",
   "ts": "2026-10-02T05:10:47+00:00"
  },
+ "josefov-kolonie:8d74d8210761": {
+  "category": "jine",
+  "confidence": 0.75,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Josefov",
+  "ts": "2027-01-01T13:13:32+00:00"
+ },
  "josefov-kolonie:90d656a6a6f5": {
   "category": "deti",
   "confidence": 0.83,
@@ -8198,6 +8302,14 @@
   "needs_review": false,
   "place": "Josefov",
   "ts": "2026-11-01T11:33:11+00:00"
+ },
+ "josefov-kolonie:910ac0f8de0c": {
+  "category": "koncert",
+  "confidence": 0.62,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Josefov",
+  "ts": "2027-01-01T13:13:32+00:00"
  },
  "josefov-kolonie:959f6dc7006b": {
   "category": "jine",
@@ -8239,6 +8351,14 @@
   "place": "Josefov",
   "ts": "2026-10-01T05:12:19+00:00"
  },
+ "josefov-kolonie:a642503db606": {
+  "category": "jine",
+  "confidence": 0.75,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Josefov",
+  "ts": "2027-01-01T13:13:32+00:00"
+ },
  "josefov-kolonie:aeff3731742f": {
   "category": "deti",
   "confidence": 0.83,
@@ -8262,6 +8382,14 @@
   "needs_review": false,
   "place": "Josefov",
   "ts": "2026-12-01T23:05:43+00:00"
+ },
+ "josefov-kolonie:b30149e28976": {
+  "category": "jine",
+  "confidence": 0.7,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Josefov",
+  "ts": "2027-01-01T13:13:32+00:00"
  },
  "josefov-kolonie:b63033ce395b": {
   "category": "koncert",
@@ -8302,6 +8430,14 @@
   "needs_review": false,
   "place": "Josefov",
   "ts": "2026-11-01T11:33:11+00:00"
+ },
+ "josefov-kolonie:c25e116234bb": {
+  "category": "jine",
+  "confidence": 0.7,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Josefov",
+  "ts": "2027-01-01T13:13:32+00:00"
  },
  "josefov-kolonie:c552033ae444": {
   "category": "film",
@@ -8398,6 +8534,14 @@
   "needs_review": false,
   "place": "Josefov",
   "ts": "2026-11-01T11:33:11+00:00"
+ },
+ "josefov-kolonie:f24956d46bdf": {
+  "category": "jine",
+  "confidence": 0.7,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Josefov",
+  "ts": "2027-01-01T13:13:32+00:00"
  },
  "josefov-kolonie:f2d9277c9388": {
   "category": "jine",
@@ -11239,6 +11383,14 @@
   "place": "Trutnov",
   "ts": "2026-10-16T09:21:30+00:00"
  },
+ "uffo:018a193182f6": {
+  "category": "koncert",
+  "confidence": 0.98,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
+ },
  "uffo:018acdfcc2f9": {
   "category": "divadlo",
   "confidence": 0.9,
@@ -11278,6 +11430,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-10-31T10:40:19+00:00"
+ },
+ "uffo:01b1d195d7b0": {
+  "category": "deti",
+  "confidence": 0.78,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:32+00:00"
  },
  "uffo:01b7544e26ca": {
   "category": "koncert",
@@ -12799,6 +12959,14 @@
   "place": "Trutnov",
   "ts": "2026-09-17T05:05:32+00:00"
  },
+ "uffo:07a511ed8038": {
+  "category": "divadlo",
+  "confidence": 0.95,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:32+00:00"
+ },
  "uffo:07a817e84e65": {
   "category": "divadlo",
   "confidence": 0.6,
@@ -13022,6 +13190,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-12-25T11:49:50+00:00"
+ },
+ "uffo:08f2327533de": {
+  "category": "divadlo",
+  "confidence": 0.7,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
  },
  "uffo:08f66f5de182": {
   "category": "prednaska",
@@ -14271,6 +14447,14 @@
   "place": "Trutnov",
   "ts": "2026-12-06T13:56:57+00:00"
  },
+ "uffo:0eb2a7d44d2a": {
+  "category": "divadlo",
+  "confidence": 0.85,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
+ },
  "uffo:0eb416988ce0": {
   "category": "divadlo",
   "confidence": 0.78,
@@ -15142,6 +15326,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-12-04T05:35:11+00:00"
+ },
+ "uffo:1259e84614d5": {
+  "category": "divadlo",
+  "confidence": 0.95,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:32+00:00"
  },
  "uffo:125b1b0d1494": {
   "category": "film",
@@ -16766,6 +16958,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-10-16T09:21:30+00:00"
+ },
+ "uffo:19754b153c45": {
+  "category": "slavnost",
+  "confidence": 0.97,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
  },
  "uffo:197dfa4d5537": {
   "category": "prednaska",
@@ -21903,6 +22103,14 @@
   "place": "Trutnov",
   "ts": "2026-10-20T09:41:47+00:00"
  },
+ "uffo:303d3a4d20d8": {
+  "category": "divadlo",
+  "confidence": 0.99,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
+ },
  "uffo:30434654cf6c": {
   "category": "koncert",
   "confidence": 0.9,
@@ -22390,6 +22598,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-09-30T05:19:05+00:00"
+ },
+ "uffo:3224236d4fed": {
+  "category": "divadlo",
+  "confidence": 0.75,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:32+00:00"
  },
  "uffo:3230e900fc2f": {
   "category": "trh",
@@ -23855,6 +24071,14 @@
   "place": "Trutnov",
   "ts": "2026-11-14T11:47:42+00:00"
  },
+ "uffo:39b5bbaf415d": {
+  "category": "divadlo",
+  "confidence": 0.97,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
+ },
  "uffo:39b9d003816b": {
   "category": "slavnost",
   "confidence": 0.91,
@@ -25102,6 +25326,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-11-06T12:30:06+00:00"
+ },
+ "uffo:3eee34e0c9ab": {
+  "category": "divadlo",
+  "confidence": 0.77,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
  },
  "uffo:3ef47391057e": {
   "category": "prednaska",
@@ -27663,6 +27895,14 @@
   "place": "Trutnov",
   "ts": "2026-11-28T13:35:23+00:00"
  },
+ "uffo:4a1b8fa1e121": {
+  "category": "deti",
+  "confidence": 0.96,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
+ },
  "uffo:4a26e5169667": {
   "category": "koncert",
   "confidence": 0.9,
@@ -27838,6 +28078,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-10-30T11:06:19+00:00"
+ },
+ "uffo:4ad99a89dd03": {
+  "category": "deti",
+  "confidence": 0.84,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
  },
  "uffo:4adc1952a6c4": {
   "category": "prednaska",
@@ -29886,6 +30134,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-12-27T11:29:15+00:00"
+ },
+ "uffo:53407708fa5e": {
+  "category": "divadlo",
+  "confidence": 0.98,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
  },
  "uffo:5361975da0ac": {
   "category": "film",
@@ -35487,6 +35743,14 @@
   "place": "Trutnov",
   "ts": "2026-09-22T10:39:26+00:00"
  },
+ "uffo:6a8a7f553e4d": {
+  "category": "prednaska",
+  "confidence": 0.9,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
+ },
  "uffo:6a8aa9fd1166": {
   "category": "koncert",
   "confidence": 0.8,
@@ -36102,6 +36366,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-12-05T13:42:17+00:00"
+ },
+ "uffo:6d38d341f5f7": {
+  "category": "deti",
+  "confidence": 0.99,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
  },
  "uffo:6d4143e45235": {
   "category": "slavnost",
@@ -39079,6 +39351,14 @@
   "place": "Trutnov",
   "ts": "2026-11-21T13:02:21+00:00"
  },
+ "uffo:793153195e52": {
+  "category": "divadlo",
+  "confidence": 0.72,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:32+00:00"
+ },
  "uffo:7943f8beae1a": {
   "category": "divadlo",
   "confidence": 0.93,
@@ -40239,6 +40519,14 @@
   "place": "Trutnov",
   "ts": "2026-11-23T15:20:56+00:00"
  },
+ "uffo:7e1b6f31c59e": {
+  "category": "film",
+  "confidence": 0.99,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:32+00:00"
+ },
  "uffo:7e1d5c10f79a": {
   "category": "divadlo",
   "confidence": 0.9,
@@ -40510,6 +40798,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-09-24T12:51:21+00:00"
+ },
+ "uffo:7f939014392d": {
+  "category": "prednaska",
+  "confidence": 0.92,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
  },
  "uffo:7fa21eb303d9": {
   "category": "film",
@@ -41318,6 +41614,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-09-22T14:31:00+00:00"
+ },
+ "uffo:83483d9358c3": {
+  "category": "divadlo",
+  "confidence": 0.99,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
  },
  "uffo:834a098247e6": {
   "category": "koncert",
@@ -42726,6 +43030,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-11-26T14:22:32+00:00"
+ },
+ "uffo:896ce3336174": {
+  "category": "deti",
+  "confidence": 0.96,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
  },
  "uffo:8971afc1cad6": {
   "category": "divadlo",
@@ -44430,6 +44742,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-11-16T13:10:45+00:00"
+ },
+ "uffo:906a2fbed284": {
+  "category": "prednaska",
+  "confidence": 0.99,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
  },
  "uffo:907d70ee1f4c": {
   "category": "jine",
@@ -51639,6 +51959,14 @@
   "place": "Trutnov",
   "ts": "2026-09-22T10:39:26+00:00"
  },
+ "uffo:ae12d395c54a": {
+  "category": "film",
+  "confidence": 0.94,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:32+00:00"
+ },
  "uffo:ae1748882fa5": {
   "category": "deti",
   "confidence": 0.95,
@@ -52038,6 +52366,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-12-16T00:45:23+00:00"
+ },
+ "uffo:af9933620e06": {
+  "category": "deti",
+  "confidence": 0.78,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:32+00:00"
  },
  "uffo:af9b78456124": {
   "category": "film",
@@ -56535,6 +56871,14 @@
   "place": "Trutnov",
   "ts": "2026-12-31T12:47:01+00:00"
  },
+ "uffo:c33a16511332": {
+  "category": "divadlo",
+  "confidence": 0.97,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
+ },
  "uffo:c33fd892789b": {
   "category": "slavnost",
   "confidence": 0.9,
@@ -57230,6 +57574,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-11-29T13:48:07+00:00"
+ },
+ "uffo:c623d316dad0": {
+  "category": "divadlo",
+  "confidence": 0.62,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
  },
  "uffo:c62f83839bba": {
   "category": "divadlo",
@@ -58502,6 +58854,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-11-03T12:22:28+00:00"
+ },
+ "uffo:cc31f551694f": {
+  "category": "film",
+  "confidence": 0.94,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:32+00:00"
  },
  "uffo:cc3b2099f161": {
   "category": "jine",
@@ -60847,6 +61207,14 @@
   "place": "Trutnov",
   "ts": "2026-09-12T05:37:37+00:00"
  },
+ "uffo:d5468c9e478d": {
+  "category": "divadlo",
+  "confidence": 0.98,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
+ },
  "uffo:d54c8b3ae4f2": {
   "category": "slavnost",
   "confidence": 0.96,
@@ -61166,6 +61534,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-10-20T09:41:47+00:00"
+ },
+ "uffo:d69fe48a2123": {
+  "category": "divadlo",
+  "confidence": 0.61,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
  },
  "uffo:d6a483005f4d": {
   "category": "prednaska",
@@ -66655,6 +67031,14 @@
   "place": "Trutnov",
   "ts": "2026-10-29T11:09:17+00:00"
  },
+ "uffo:ee689ddfd474": {
+  "category": "prednaska",
+  "confidence": 0.99,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
+ },
  "uffo:ee6d9686e691": {
   "category": "film",
   "confidence": 0.8,
@@ -68311,6 +68695,14 @@
   "place": "Trutnov",
   "ts": "2026-09-24T08:51:33+00:00"
  },
+ "uffo:f610c8ee4d49": {
+  "category": "divadlo",
+  "confidence": 0.72,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:32+00:00"
+ },
  "uffo:f614255edc4d": {
   "category": "prednaska",
   "confidence": 0.93,
@@ -68542,6 +68934,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-12-31T12:47:01+00:00"
+ },
+ "uffo:f6fcdac699a0": {
+  "category": "prednaska",
+  "confidence": 0.99,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
  },
  "uffo:f6fe3fdcc48f": {
   "category": "jine",
@@ -69103,6 +69503,14 @@
   "place": "Trutnov",
   "ts": "2026-12-04T05:35:11+00:00"
  },
+ "uffo:f907b2ec3b32": {
+  "category": "divadlo",
+  "confidence": 0.98,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
+ },
  "uffo:f90b398f54c3": {
   "category": "prednaska",
   "confidence": 0.75,
@@ -69294,6 +69702,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-09-28T11:14:17+00:00"
+ },
+ "uffo:fa173a21ecc0": {
+  "category": "koncert",
+  "confidence": 0.99,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
  },
  "uffo:fa177d68039a": {
   "category": "divadlo",
@@ -69950,6 +70366,14 @@
   "needs_review": false,
   "place": "Trutnov",
   "ts": "2026-10-30T11:06:06+00:00"
+ },
+ "uffo:fcbc34458105": {
+  "category": "deti",
+  "confidence": 0.98,
+  "model": "gpt-6-luna",
+  "needs_review": false,
+  "place": "Trutnov",
+  "ts": "2027-01-01T13:13:25+00:00"
  },
  "uffo:fcbd6d006ea4": {
   "category": "film",

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T12:10:22+00:00",
+ "fetched_at": "2027-01-01T13:06:38+00:00",
  "events": [
   {
    "title": "Cestovatelské promítání v Jičíně",
@@ -240,30 +240,6 @@
    "lon": null,
    "geo": null,
    "id": "lazne-belohrad:7cc702f6c7a8"
-  },
-  {
-   "title": "KULTURNÍ PROGRAM - listopad/prosinec",
-   "start": "2026-11-01T08:44:00+01:00",
-   "source": "lazne-belohrad",
-   "url": "https://www.lazne-belohrad.cz/kalendar-akci/kulturni-program-listopadprosinec",
-   "end": "2026-12-31T08:44:00+01:00",
-   "all_day": false,
-   "place": null,
-   "place_raw": null,
-   "venue": "MKS Lázně Bělohrad",
-   "category": null,
-   "native_category": "Doporučujeme, Program",
-   "description": "S příchodem chladnějších dnů přichází i nový kulturní program. Na listopad a prosinec jsme pro vás připravili pestrou nabídku akcí, ze které si určitě vyberete. Mrkněte na plakát a naplánujte si, kam vyrazíte.",
-   "image": "https://www.lazne-belohrad.cz/image.php?nid=21730&oid=14070951",
-   "native_id": "https://www.lazne-belohrad.cz/kalendar-akci/kulturni-program-listopadprosinec",
-   "ongoing": false,
-   "sources": [],
-   "urls": [],
-   "needs_review": false,
-   "lat": null,
-   "lon": null,
-   "geo": null,
-   "id": "lazne-belohrad:7815d644e30e"
   },
   {
    "title": "Výstava Cesty Michala Halvy (Obrazy z let 1993-2026)",

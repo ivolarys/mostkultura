@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T12:45:05+00:00",
+ "fetched_at": "2027-01-01T13:10:12+00:00",
  "events": [
   {
    "title": "6 zemí jižní Afriky",
@@ -168,6 +168,30 @@
    "lon": null,
    "geo": null,
    "id": "sd-jilm:4c1508e3f32a"
+  },
+  {
+   "title": "Kyanotypie",
+   "start": "2027-01-30T10:00:00+01:00",
+   "source": "sd-jilm",
+   "url": "https://www.sdjilm.cz/sd-jilm/workshop/kyanotypie-2027",
+   "end": null,
+   "all_day": false,
+   "place": null,
+   "place_raw": null,
+   "venue": "SD Jilm",
+   "category": "prednaska",
+   "native_category": "Workshop",
+   "description": "Přijďte objevit kouzlo jedné z nejstarších fotografických technik! Kreativní workshop kyanotypie propojí fotografování, tvoření i trochu té fotografické magie – před očima účastníků se na obyčejném papíře postupně objeví charakteristický modrobílý obraz.",
+   "image": "https://www.sdjilm.cz/storage/app/uploads/public/6b3/669/4a9/thumb_2128_250_250_0_0_auto.webp",
+   "native_id": "826|2027-01-30T10:00:00+01:00",
+   "ongoing": false,
+   "sources": [],
+   "urls": [],
+   "needs_review": false,
+   "lat": null,
+   "lon": null,
+   "geo": null,
+   "id": "sd-jilm:dc9213b89483"
   },
   {
    "title": "Pořád jsem to já",
